@@ -100,6 +100,7 @@ CRUD compartido por los dos usuarios de Cognito; ambos pueden editar y eliminar.
 - **Contenido:** mensaje (`description`), imagen (`imageUrl`), cancion (`song`), enlace de regalo (`giftUrl`) e instrucciones opcionales; al menos uno es requerido.
 - **Tipos:** `giftType`: `fisico` (predeterminado), `digital` o `aplicacion`. El enlace puede apuntar a Amazon, Mercado Libre, una aplicacion o un regalo digital; no se realizan compras ni entregas.
 - **Extras:** pista publica (`hint`) e icono (`icon`, predeterminado `card_giftcard`).
+- **Guia frontend:** [SURPRISE_GIFTS_FRONTEND_INTEGRATION.md](SURPRISE_GIFTS_FRONTEND_INTEGRATION.md)
 
 Ejemplo de `POST /regalos-sorpresa` con JWT de Cognito:
 
