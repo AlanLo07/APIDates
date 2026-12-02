@@ -91,6 +91,63 @@ Catalogo editable por ambos integrantes, seleccion semanal compartida y respuest
 - **Endpoints:** `/weekly-questions`, `/weekly-questions/*`
 - **Guia frontend:** [WEEKLY_QUESTIONS_FRONTEND_INTEGRATION.md](WEEKLY_QUESTIONS_FRONTEND_INTEGRATION.md)
 
+### Regalos sorpresa
+CRUD compartido por los dos usuarios de Cognito; ambos pueden editar y eliminar.
+- **Tabla:** `SurpriseGiftsTable`
+- **Funcion:** `surprise-gifts-crud`
+- **Endpoints:** `GET/POST /regalos-sorpresa`, `GET/PUT/DELETE /regalos-sorpresa/{id}`, `PATCH /regalos-sorpresa/{id}/abrir`
+- **Apertura:** `date` en `dd-mm-yyyy`, a medianoche de `America/Mexico_City`. Crear o reprogramar requiere una fecha futura.
+- **Contenido:** mensaje (`description`), imagen (`imageUrl`), cancion (`song`), enlace de regalo (`giftUrl`) e instrucciones opcionales; al menos uno es requerido.
+- **Tipos:** `giftType`: `fisico` (predeterminado), `digital` o `aplicacion`. El enlace puede apuntar a Amazon, Mercado Libre, una aplicacion o un regalo digital; no se realizan compras ni entregas.
+- **Extras:** pista publica (`hint`) e icono (`icon`, predeterminado `card_giftcard`).
+
+Ejemplo de `POST /regalos-sorpresa` con JWT de Cognito:
+
+```json
+{
+  "title": "Una sorpresa para ti",
+  "date": "25-12-2026",
+  "giftType": "fisico",
+  "hint": "Algo para nuestros momentos juntos",
+  "description": "Gracias por hacer tan especiales mis dias",
+  "imageUrl": "https://example.com/regalo.jpg",
+  "song": {
+    "title": "Nuestra cancion",
+    "artista": "Nuestro artista favorito",
+    "link": "https://open.spotify.com/track/ID"
+  },
+  "giftUrl": "https://www.amazon.com/dp/PRODUCTO",
+  "instructions": "Busca la caja junto al arbol"
+}
+```
+
+El listado devuelve un array; crear, consultar, editar y abrir devuelven un objeto.
+Mientras `bloqueado` sea `true`, **ninguna respuesta incluye**
+`description`, `imageUrl`, `song`, `giftUrl` ni `instructions`, para ninguno de los dos usuarios.
+Los metadatos publicos son `id`, `title`, `date`, `giftType`, `hint`, `icon`,
+`abierta`, `openedAt`, `createdAt`, `updatedAt`, `createdBy`, `updatedBy` y `version`.
+Todas las vistas incluyen ademas `bloqueado`, `canOpen` y `timeZone`; no pongas secretos en el titulo ni la pista.
+La fecha habilita `canOpen`, pero el contenido solo se revela tras `PATCH .../abrir`
+con body vacio o `{}`; `abierta` y `openedAt` los controla exclusivamente el servidor.
+La apertura es compartida e idempotente. No se puede cambiar la fecha de un regalo ya abierto.
+
+`PUT` modifica solo los campos enviados y exige la `version` de la ultima consulta,
+por ejemplo `{"version": 1, "description": "Un nuevo mensaje"}`.
+Devuelve la version incrementada sin revelar contenido bloqueado.
+Para quitar campos opcionales envia `""`; para quitar la cancion envia `null`.
+La cancion requiere `title` y `link`; `artista` es opcional.
+Los enlaces requieren HTTPS; `song.link` tambien acepta `spotify:track:ID`.
+Los conflictos concurrentes devuelven `409`; vuelve a consultar antes de reintentar.
+Validaciones: `400`, sin JWT: `401`, usuario ajeno o apertura anticipada: `403`,
+regalo inexistente: `404`, servicio AWS no disponible: `503`.
+
+Se reutiliza la misma regla de pareja que en preguntas semanales: exactamente dos
+usuarios registrados en el User Pool. Las respuestas llevan `Cache-Control: no-store`.
+El bloqueo protege las respuestas de la API, no archivos o enlaces ya conocidos:
+el bucket de imagenes existente es publico. Para contenido confidencial utiliza
+almacenamiento privado; esta funcion no cambia los permisos de S3.
+Los recursos se agregan a la plantilla SAM y requieren despliegue para estar disponibles en AWS.
+
 ---
 
 ## 📁 Estructura del Proyecto

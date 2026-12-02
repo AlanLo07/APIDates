@@ -1,5 +1,4 @@
 """Shared weekly questions for the two registered Cognito users."""
-import hashlib
 import logging
 import os
 import random
@@ -12,6 +11,7 @@ from boto3.dynamodb.conditions import Key
 from boto3.dynamodb.types import TypeSerializer
 from botocore.exceptions import ClientError
 
+from common.couples import CoupleError, couple_context
 from common.utils import build_response, log_event, parse_body, query_all
 
 logger = logging.getLogger()
@@ -57,33 +57,10 @@ def _week(now):
 
 
 def _context(event):
-    claims = event.get("requestContext", {}).get("authorizer", {}).get("jwt", {}).get("claims", {})
-    sub = str(claims.get("sub") or "").strip()
-    if not sub:
-        raise QuestionError("Usuario no autenticado", 401)
-    if not USER_POOL_ID:
-        raise QuestionError("Falta configurar COGNITO_USER_POOL_ID", 503)
-    users = []
-    params = {"UserPoolId": USER_POOL_ID, "Limit": 3}
-    while True:
-        response = cognito.list_users(**params)
-        for profile in response.get("Users", []):
-            attrs = {entry["Name"]: entry["Value"] for entry in profile.get("Attributes", [])}
-            users.append({"sub": str(attrs.get("sub") or "").strip(),
-                          "name": str(attrs.get("name") or "").strip()})
-        if len(users) > 2:
-            raise QuestionError("Se requieren exactamente dos usuarios en Cognito", 503)
-        token = response.get("PaginationToken")
-        if not token:
-            break
-        params["PaginationToken"] = token
-    subs = sorted(user["sub"] for user in users)
-    if len(subs) != 2 or not all(subs) or subs[0] == subs[1]:
-        raise QuestionError("Se requieren dos usuarios con identificadores diferentes", 503)
-    if sub not in subs:
-        raise QuestionError("El usuario no pertenece a la pareja", 403)
-    digest = hashlib.sha256("|".join(subs).encode("utf-8")).hexdigest()[:24]
-    return {"pk": f"COUPLE#{digest}", "sub": sub, "users": users}
+    try:
+        return couple_context(event, cognito, USER_POOL_ID)
+    except CoupleError as exc:
+        raise QuestionError(str(exc), exc.status_code) from exc
 
 
 def _text(value, field, maximum):
