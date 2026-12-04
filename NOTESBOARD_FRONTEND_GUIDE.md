@@ -19,9 +19,14 @@ Crea un archivo `.env` o `constants.dart`:
 
 ```dart
 class ApiConstants {
-  static const String baseUrl = 'https://tu-api.com/api';
+  // Reemplaza con tu URL base real del despliegue
+  // Formato: https://[api-gateway-id].execute-api.[region].amazonaws.com/api
+  static const String baseUrl = '${YOUR_API_GATEWAY_URL}/api';
   static const String notesBoardEndpoint = '$baseUrl/notesboard';
   static const int timeoutSeconds = 30;
+  
+  // Ejemplo de URL completa:
+  // static const String baseUrl = 'https://abc123def456.execute-api.us-east-1.amazonaws.com/api';
 }
 ```
 
@@ -32,7 +37,8 @@ class ApiHeaders {
     return {
       'Content-Type': 'application/json',
       'Accept': 'application/json',
-      'Authorization': 'Bearer ${AuthService.token}', // si usas autenticación
+      // Este CRUD NO requiere autenticación
+      // No envíes 'Authorization' header
     };
   }
 }
@@ -49,7 +55,9 @@ import 'package:http/http.dart' as http;
 import 'dart:convert';
 
 class NotesBoardService {
-  static const String _baseUrl = 'https://tu-api.com/api/notesboard';
+  // Reemplaza con tu URL del despliegue real
+  // Formato: https://[api-gateway-id].execute-api.[region].amazonaws.com/api/notesboard
+  static const String _baseUrl = '${ApiConstants.notesBoardEndpoint}';
   final http.Client _client;
 
   NotesBoardService({http.Client? client}) : _client = client ?? http.Client();

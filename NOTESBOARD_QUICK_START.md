@@ -296,11 +296,16 @@ Día 6-7: Deploy
 
 ## 💡 Tips Importantes
 
-1. **API URL:** Reemplaza `https://tu-api.com/api` con tu URL real
-2. **Modelos:** Asegúrate que tus modelos Dart coincidan con la respuesta JSON
-3. **Testing:** Primero con mock data, luego con API real
-4. **Validación:** Se hace en frontend Y backend
-5. **Performance:** Usa `ListView.builder`, no `ListView`
+1. **API URL:** Reemplaza con tu URL de API Gateway real
+   ```
+   Formato: https://[api-id].execute-api.[region].amazonaws.com/api
+   Ejemplo: https://abc123def456.execute-api.us-east-1.amazonaws.com/api
+   ```
+2. **Autenticación:** Este CRUD **NO requiere** JWT ni Authorization headers
+3. **Modelos:** Asegúrate que tus modelos Dart coincidan con la respuesta JSON
+4. **Testing:** Primero con mock data, luego con API real
+5. **Validación:** Se hace en frontend Y backend
+6. **Performance:** Usa `ListView.builder`, no `ListView`
 
 ---
 

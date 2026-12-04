@@ -101,7 +101,10 @@ lib/
 // lib/core/constants/api_constants.dart
 
 class ApiConstants {
-  static const String baseUrl = 'https://tu-api-url.com/api';
+  // Reemplaza con tu URL de API Gateway real
+  // Formato: https://[api-id].execute-api.[region].amazonaws.com/api
+  // Ejemplo: https://abc123def456.execute-api.us-east-1.amazonaws.com/api
+  static const String baseUrl = 'YOUR_API_GATEWAY_URL_HERE/api';
   
   // Endpoints
   static const String notesBoardEndpoint = '$baseUrl/notesboard';
@@ -110,7 +113,7 @@ class ApiConstants {
   static const Duration connectTimeout = Duration(seconds: 30);
   static const Duration receiveTimeout = Duration(seconds: 30);
   
-  // Headers
+  // Headers (Este CRUD no requiere Authorization)
   static Map<String, String> defaultHeaders = {
     'Content-Type': 'application/json',
     'Accept': 'application/json',
@@ -610,9 +613,12 @@ flutter build ios
 Crea un archivo `.env`:
 
 ```
-API_BASE_URL=https://tu-api.com/api
+# Reemplaza con tu URL de API Gateway real
+# Formato: https://[api-id].execute-api.[region].amazonaws.com/api
+API_BASE_URL=https://abc123def456.execute-api.us-east-1.amazonaws.com/api
 NOTESBOARD_ENDPOINT=/notesboard
 API_TIMEOUT=30
+# Nota: Este CRUD NO requiere autenticación
 ```
 
 Y usa con el package `flutter_dotenv`:

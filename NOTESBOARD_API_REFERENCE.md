@@ -2,14 +2,64 @@
 
 ## Base URL
 ```
-https://tu-api.com/api/notesboard
+${ApiUrl}/notesboard
+```
+
+**Donde `ApiUrl` es la URL base del backend de APIDates** (sin el segmento `/notesboard`)
+
+**Ejemplo:**
+```
+https://abc123.execute-api.us-east-1.amazonaws.com/api/notesboard
 ```
 
 ---
 
-## 📡 Endpoints
+## 📋 Autenticación y Headers
 
-### 1. Obtener Todas las Notas
+**Este CRUD NO está protegido por Cognito** (a diferencia de otros CRUD del proyecto).
+
+Headers para todas las solicitudes:
+
+```http
+Content-Type: application/json
+Accept: application/json
+```
+
+**Notas:**
+- No envíes `Authorization: Bearer <token>`
+- No es necesario autenticación JWT
+- Acceso público por despliegue sin restricciones
+
+---
+
+## 🔐 Restricciones (Ninguna en esta versión)
+
+---
+
+## 📊 Estructura de Datos
+
+### Modelo de Nota
+```json
+{
+  "id": "string (UUID)",
+  "message": "string (5-2000 caracteres)",
+  "author": "string (2-100 caracteres)",
+  "emoji": "string (1 emoji, default: 💝)",
+  "createdAt": "ISO 8601 UTC",
+  "updatedAt": "ISO 8601 UTC"
+}
+```
+
+**Reglas de validación:**
+- `message`: Obligatorio, 5-2000 caracteres
+- `author`: Obligatorio, 2-100 caracteres
+- `emoji`: Opcional, default `💝`, máx 1 emoji
+- `id`: Generado automáticamente en backend (UUID v4)
+- `createdAt` / `updatedAt`: Generados automáticamente
+
+---
+
+## 📡 Endpoints
 ```http
 GET /notesboard
 ```
@@ -246,27 +296,29 @@ class NoteModel {
 
 ---
 
-## 🔐 Headers Requeridos
+## 🔗 Headers Requeridos
 
 ```dart
 {
   'Content-Type': 'application/json',
   'Accept': 'application/json',
-  // Opcional si usas autenticación:
-  // 'Authorization': 'Bearer {token}'
 }
 ```
+
+**Nota:** No es necesario `Authorization` ni autenticación para este CRUD.
 
 ---
 
 ## 📋 Ejemplo Completo en cURL
 
+**Reemplaza `${ApiUrl}` con tu URL base real** (ej: `https://abc123.execute-api.us-east-1.amazonaws.com/api`)
+
 ### Crear nota:
 ```bash
-curl -X POST https://tu-api.com/api/notesboard \
+curl -X POST ${ApiUrl}/notesboard \
   -H "Content-Type: application/json" \
   -d '{
-    "message": "Te amo",
+    "message": "Te amo cada día más",
     "author": "Alan",
     "emoji": "💝"
   }'
@@ -274,22 +326,22 @@ curl -X POST https://tu-api.com/api/notesboard \
 
 ### Obtener todas:
 ```bash
-curl https://tu-api.com/api/notesboard
+curl ${ApiUrl}/notesboard
 ```
 
 ### Obtener por autor:
 ```bash
-curl "https://tu-api.com/api/notesboard?author=Alan"
+curl "${ApiUrl}/notesboard?author=Alan"
 ```
 
 ### Obtener una nota:
 ```bash
-curl https://tu-api.com/api/notesboard/550e8400-e29b-41d4-a716-446655440000
+curl ${ApiUrl}/notesboard/550e8400-e29b-41d4-a716-446655440000
 ```
 
 ### Actualizar:
 ```bash
-curl -X PUT https://tu-api.com/api/notesboard/550e8400-e29b-41d4-a716-446655440000 \
+curl -X PUT ${ApiUrl}/notesboard/550e8400-e29b-41d4-a716-446655440000 \
   -H "Content-Type: application/json" \
   -d '{
     "message": "Te amo aún más",
@@ -299,7 +351,7 @@ curl -X PUT https://tu-api.com/api/notesboard/550e8400-e29b-41d4-a716-4466554400
 
 ### Eliminar:
 ```bash
-curl -X DELETE https://tu-api.com/api/notesboard/550e8400-e29b-41d4-a716-446655440000
+curl -X DELETE ${ApiUrl}/notesboard/550e8400-e29b-41d4-a716-446655440000
 ```
 
 ---
@@ -337,41 +389,57 @@ curl -X DELETE https://tu-api.com/api/notesboard/550e8400-e29b-41d4-a716-4466554
 
 1. **Crear colección:** "NotesBoardAPI"
 
-2. **Requests:**
+2. **Variables de entorno:**
+   - `base_url` = `${ApiUrl}/notesboard`
+   - `note_id` = ID obtenido de respuestas anteriores
+
+3. **Requests:**
 
 **GET - Todas las notas**
 ```
-GET {{base_url}}/notesboard
+GET {{base_url}}
 ```
 
 **GET - Por autor**
 ```
-GET {{base_url}}/notesboard?author=Alan
+GET {{base_url}}?author=Alan
 ```
 
 **POST - Crear nota**
 ```
-POST {{base_url}}/notesboard
+POST {{base_url}}
+Headers:
+  Content-Type: application/json
+
 Body (JSON):
 {
-  "message": "Test message",
-  "author": "Test Author",
+  "message": "Mi mensaje romántico",
+  "author": "Alan",
   "emoji": "💝"
 }
 ```
 
+**GET - Una nota específica**
+```
+GET {{base_url}}/{{note_id}}
+```
+
 **PUT - Actualizar**
 ```
-PUT {{base_url}}/notesboard/{{note_id}}
+PUT {{base_url}}/{{note_id}}
+Headers:
+  Content-Type: application/json
+
 Body (JSON):
 {
-  "message": "Updated message"
+  "message": "Mensaje actualizado",
+  "emoji": "💖"
 }
 ```
 
 **DELETE - Eliminar**
 ```
-DELETE {{base_url}}/notesboard/{{note_id}}
+DELETE {{base_url}}/{{note_id}}
 ```
 
 ---

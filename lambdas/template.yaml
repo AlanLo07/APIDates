@@ -100,6 +100,7 @@ Globals:
         COUPONS_TABLE_NAME: !Ref CouponsTable
         MONTHLY_CHALLENGES_TABLE_NAME: !Ref MonthlyChallengesTable
         MONTHLY_CHALLENGES_CATALOG_TABLE_NAME: !Ref MonthlyChallengesCatalogTable
+        NOTESBOARD_TABLE_NAME: !Ref NotesBoardTable
         POWERTOOLS_LOG_LEVEL: INFO
     Layers:
       - !Ref CommonLayer
@@ -796,6 +797,49 @@ Resources:
             Method: DELETE
             Path: /challenges/{id}
 
+  # ── Lambda: NotesBoard CRUD (Pizarró de Notas) ───────────────────────────
+  NotesBoardFunction:
+    Type: AWS::Serverless::Function
+    Properties:
+      FunctionName: notesboard-crud
+      CodeUri: functions/NotesBoardCRUD/
+      Handler: handler.lambda_handler
+      Description: "CRUD de Notas de Pizarró - Notas románticas, recuerdos y mensajes personalizados"
+      Policies:
+        - DynamoDBCrudPolicy:
+            TableName: !Ref NotesBoardTable
+      Events:
+        GetAll:
+          Type: HttpApi
+          Properties:
+            ApiId: !Ref CitasApi
+            Method: GET
+            Path: /notesboard
+        GetOne:
+          Type: HttpApi
+          Properties:
+            ApiId: !Ref CitasApi
+            Method: GET
+            Path: /notesboard/{id}
+        Create:
+          Type: HttpApi
+          Properties:
+            ApiId: !Ref CitasApi
+            Method: POST
+            Path: /notesboard
+        Update:
+          Type: HttpApi
+          Properties:
+            ApiId: !Ref CitasApi
+            Method: PUT
+            Path: /notesboard/{id}
+        Delete:
+          Type: HttpApi
+          Properties:
+            ApiId: !Ref CitasApi
+            Method: DELETE
+            Path: /notesboard/{id}
+
   # ── Lambda: Dice CRUD (Acciones, Zonas, Modificadores) ──────────────────────
   DiceFunction:
     Type: AWS::Serverless::Function
@@ -898,6 +942,38 @@ Resources:
         - IndexName: level-index
           KeySchema:
             - AttributeName: level
+              KeyType: HASH
+          Projection:
+            ProjectionType: ALL
+      PointInTimeRecoverySpecification:
+        PointInTimeRecoveryEnabled: true
+      SSESpecification:
+        SSEEnabled: true
+      Tags:
+        - Key: Project
+          Value: citas-app
+
+  # ── DynamoDB: Tabla NotesBoard (Pizarró de Notas) ──────────────────────────
+  NotesBoardTable:
+    Type: AWS::DynamoDB::Table
+    DeletionPolicy: Retain
+    UpdateReplacePolicy: Retain
+    Properties:
+      TableName: NotesBoardTable
+      BillingMode: PAY_PER_REQUEST
+      AttributeDefinitions:
+        - AttributeName: id
+          AttributeType: S
+        - AttributeName: author
+          AttributeType: S
+      KeySchema:
+        - AttributeName: id
+          KeyType: HASH
+      # GSI para filtrar eficientemente por autor
+      GlobalSecondaryIndexes:
+        - IndexName: author-index
+          KeySchema:
+            - AttributeName: author
               KeyType: HASH
           Projection:
             ProjectionType: ALL
@@ -2100,6 +2176,14 @@ Outputs:
   ChallengesEndpoint:
     Description: "Endpoint de Challenges"
     Value: !Sub "https://${CitasApi}.execute-api.${AWS::Region}.amazonaws.com/challenges"
+
+  NotesBoardTableName:
+    Description: "Nombre de la tabla NotesBoard"
+    Value: !Ref NotesBoardTable
+
+  NotesBoardEndpoint:
+    Description: "Endpoint de Notas de Pizarró"
+    Value: !Sub "https://${CitasApi}.execute-api.${AWS::Region}.amazonaws.com/notesboard"
 
   DiceTableName:
     Description: "Nombre de la tabla Dice"

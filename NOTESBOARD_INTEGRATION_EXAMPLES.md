@@ -769,7 +769,12 @@ void main() {
 ## Próximos Pasos
 
 1. Copia estos ejemplos a tu proyecto Flutter
-2. Ajusta la URL base del API (`https://tu-api.com/api`)
+2. Ajusta la URL base del API con tu despliegue real:
+   ```dart
+   // Reemplaza con tu API Gateway URL
+   // Formato: https://[api-id].execute-api.[region].amazonaws.com/api
+   static const String baseUrl = 'YOUR_API_GATEWAY_URL_HERE/api';
+   ```
 3. Instala las dependencias necesarias:
    ```yaml
    dependencies:
@@ -778,3 +783,4 @@ void main() {
    ```
 4. Prueba primero con un servicio mock
 5. Integra con tu pantalla principal
+6. Este CRUD **no requiere autenticación** (a diferencia de otros CRUD del proyecto)
