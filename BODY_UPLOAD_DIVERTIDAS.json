@@ -1,0 +1,252 @@
+[
+  {
+    "id": "666e8400-e29b-41d4-a716-446655550001",
+    "text": "Si tuvieras que elegir entre yo y una pizza gigante, ¿cuántas rodajas debería tener para ganarte?",
+    "category": "Absurdo y Diversión",
+    "version": 1,
+    "createdAt": "2026-12-07T13:00:00Z",
+    "updatedAt": "2026-12-07T13:00:00Z",
+    "createdBy": "admin",
+    "updatedBy": "admin"
+  },
+  {
+    "id": "666e8400-e29b-41d4-a716-446655550002",
+    "text": "¿Cuál es tu superpoder secreto que solo yo conozco?",
+    "category": "Absurdo y Diversión",
+    "version": 1,
+    "createdAt": "2026-12-07T13:00:00Z",
+    "updatedAt": "2026-12-07T13:00:00Z",
+    "createdBy": "admin",
+    "updatedBy": "admin"
+  },
+  {
+    "id": "666e8400-e29b-41d4-a716-446655550003",
+    "text": "¿Qué animal más raro me parecería físicamente si tuviera que transformarme en uno?",
+    "category": "Absurdo y Diversión",
+    "version": 1,
+    "createdAt": "2026-12-07T13:00:00Z",
+    "updatedAt": "2026-12-07T13:00:00Z",
+    "createdBy": "admin",
+    "updatedBy": "admin"
+  },
+  {
+    "id": "666e8400-e29b-41d4-a716-446655550004",
+    "text": "¿Qué habilidad completamente inútil me enseñarías si tuvieras que elegir una?",
+    "category": "Absurdo y Diversión",
+    "version": 1,
+    "createdAt": "2026-12-07T13:00:00Z",
+    "updatedAt": "2026-12-07T13:00:00Z",
+    "createdBy": "admin",
+    "updatedBy": "admin"
+  },
+  {
+    "id": "666e8400-e29b-41d4-a716-446655550005",
+    "text": "Si pudieras teletransportarte a cualquier lugar ahora mismo, ¿a dónde iríamos y qué haríamos allí?",
+    "category": "Fantasía y Aventura",
+    "version": 1,
+    "createdAt": "2026-12-07T13:00:00Z",
+    "updatedAt": "2026-12-07T13:00:00Z",
+    "createdBy": "admin",
+    "updatedBy": "admin"
+  },
+  {
+    "id": "666e8400-e29b-41d4-a716-446655550006",
+    "text": "¿Qué cola elegiría si de repente pudiera tener una?",
+    "category": "Absurdo y Diversión",
+    "version": 1,
+    "createdAt": "2026-12-07T13:00:00Z",
+    "updatedAt": "2026-12-07T13:00:00Z",
+    "createdBy": "admin",
+    "updatedBy": "admin"
+  },
+  {
+    "id": "666e8400-e29b-41d4-a716-446655550007",
+    "text": "Si fuéramos personajes de un videojuego, ¿cuál sería tu rol? (guerrero, mago, pícaro, sanador, etc.)",
+    "category": "Juegos y Fantasía",
+    "version": 1,
+    "createdAt": "2026-12-07T13:00:00Z",
+    "updatedAt": "2026-12-07T13:00:00Z",
+    "createdBy": "admin",
+    "updatedBy": "admin"
+  },
+  {
+    "id": "666e8400-e29b-41d4-a716-446655550008",
+    "text": "¿Qué comida serías y de qué forma extraña me comerías?",
+    "category": "Absurdo y Diversión",
+    "version": 1,
+    "createdAt": "2026-12-07T13:00:00Z",
+    "updatedAt": "2026-12-07T13:00:00Z",
+    "createdBy": "admin",
+    "updatedBy": "admin"
+  },
+  {
+    "id": "666e8400-e29b-41d4-a716-446655550009",
+    "text": "¿Qué sabor tengo: dulce, salado, amargo, picante o algo completamente inesperado?",
+    "category": "Absurdo y Diversión",
+    "version": 1,
+    "createdAt": "2026-12-07T13:00:00Z",
+    "updatedAt": "2026-12-07T13:00:00Z",
+    "createdBy": "admin",
+    "updatedBy": "admin"
+  },
+  {
+    "id": "666e8400-e29b-41d4-a716-446655550010",
+    "text": "¿Cuál es la probabilidad real de que conquistemos el mundo juntos?",
+    "category": "Absurdo y Diversión",
+    "version": 1,
+    "createdAt": "2026-12-07T13:00:00Z",
+    "updatedAt": "2026-12-07T13:00:00Z",
+    "createdBy": "admin",
+    "updatedBy": "admin"
+  },
+  {
+    "id": "666e8400-e29b-41d4-a716-446655550011",
+    "text": "¿Cuál es el nombre más ridículo que me pusiste en secreto en tus contactos?",
+    "category": "Bromas y Risas",
+    "version": 1,
+    "createdAt": "2026-12-07T13:00:00Z",
+    "updatedAt": "2026-12-07T13:00:00Z",
+    "createdBy": "admin",
+    "updatedBy": "admin"
+  },
+  {
+    "id": "666e8400-e29b-41d4-a716-446655550012",
+    "text": "¿Qué talento completamente oculto tengo que nadie cree que poseo?",
+    "category": "Bromas y Risas",
+    "version": 1,
+    "createdAt": "2026-12-07T13:00:00Z",
+    "updatedAt": "2026-12-07T13:00:00Z",
+    "createdBy": "admin",
+    "updatedBy": "admin"
+  },
+  {
+    "id": "666e8400-e29b-41d4-a716-446655550013",
+    "text": "¿En qué baile más vergonzoso me atraparías haciendo cuando creo que nadie me ve?",
+    "category": "Bromas y Risas",
+    "version": 1,
+    "createdAt": "2026-12-07T13:00:00Z",
+    "updatedAt": "2026-12-07T13:00:00Z",
+    "createdBy": "admin",
+    "updatedBy": "admin"
+  },
+  {
+    "id": "666e8400-e29b-41d4-a716-446655550014",
+    "text": "¿Cuál es el hábito más raro que solo tú has notado que hago?",
+    "category": "Bromas y Risas",
+    "version": 1,
+    "createdAt": "2026-12-07T13:00:00Z",
+    "updatedAt": "2026-12-07T13:00:00Z",
+    "createdBy": "admin",
+    "updatedBy": "admin"
+  },
+  {
+    "id": "666e8400-e29b-41d4-a716-446655550015",
+    "text": "Escribe el primer verso de un rap completamente absurdo sobre mis habilidades (o falta de ellas)",
+    "category": "Bromas y Risas",
+    "version": 1,
+    "createdAt": "2026-12-07T13:00:00Z",
+    "updatedAt": "2026-12-07T13:00:00Z",
+    "createdBy": "admin",
+    "updatedBy": "admin"
+  },
+  {
+    "id": "666e8400-e29b-41d4-a716-446655550016",
+    "text": "¿En qué película, serie o videojuego oldschool sería yo un NPC memorable?",
+    "category": "Juegos y Fantasía",
+    "version": 1,
+    "createdAt": "2026-12-07T13:00:00Z",
+    "updatedAt": "2026-12-07T13:00:00Z",
+    "createdBy": "admin",
+    "updatedBy": "admin"
+  },
+  {
+    "id": "666e8400-e29b-41d4-a716-446655550017",
+    "text": "¿En dónde viviríamos si pudiéramos vivir en cualquier película, serie o videojuego?",
+    "category": "Juegos y Fantasía",
+    "version": 1,
+    "createdAt": "2026-12-07T13:00:00Z",
+    "updatedAt": "2026-12-07T13:00:00Z",
+    "createdBy": "admin",
+    "updatedBy": "admin"
+  },
+  {
+    "id": "666e8400-e29b-41d4-a716-446655550018",
+    "text": "¿Qué meme me describes mejor y por qué?",
+    "category": "Juegos y Fantasía",
+    "version": 1,
+    "createdAt": "2026-12-07T13:00:00Z",
+    "updatedAt": "2026-12-07T13:00:00Z",
+    "createdBy": "admin",
+    "updatedBy": "admin"
+  },
+  {
+    "id": "666e8400-e29b-41d4-a716-446655550019",
+    "text": "¿A dónde exactamente nos teletransportaríamos si tuviéramos esa capacidad en este momento?",
+    "category": "Fantasía y Aventura",
+    "version": 1,
+    "createdAt": "2026-12-07T13:00:00Z",
+    "updatedAt": "2026-12-07T13:00:00Z",
+    "createdBy": "admin",
+    "updatedBy": "admin"
+  },
+  {
+    "id": "666e8400-e29b-41d4-a716-446655550020",
+    "text": "Si tuviéramos que naufragos en una isla, ¿qué 3 cosas traerías (sin incluir comida ni agua)?",
+    "category": "Fantasía y Aventura",
+    "version": 1,
+    "createdAt": "2026-12-07T13:00:00Z",
+    "updatedAt": "2026-12-07T13:00:00Z",
+    "createdBy": "admin",
+    "updatedBy": "admin"
+  },
+  {
+    "id": "666e8400-e29b-41d4-a716-446655550021",
+    "text": "¿Cuál sería el título más absurdo pero honesto de un libro escrito sobre nosotros?",
+    "category": "Fantasía y Aventura",
+    "version": 1,
+    "createdAt": "2026-12-07T13:00:00Z",
+    "updatedAt": "2026-12-07T13:00:00Z",
+    "createdBy": "admin",
+    "updatedBy": "admin"
+  },
+  {
+    "id": "666e8400-e29b-41d4-a716-446655550022",
+    "text": "¿Cuál es la habilidad más sorprendentemente inútil que descubriste que hago bien?",
+    "category": "Observación Divertida",
+    "version": 1,
+    "createdAt": "2026-12-07T13:00:00Z",
+    "updatedAt": "2026-12-07T13:00:00Z",
+    "createdBy": "admin",
+    "updatedBy": "admin"
+  },
+  {
+    "id": "666e8400-e29b-41d4-a716-446655550023",
+    "text": "Si existiera una religión donde yo soy una deidad, ¿cuáles serían mis poderes y mis rituales?",
+    "category": "Observación Divertida",
+    "version": 1,
+    "createdAt": "2026-12-07T13:00:00Z",
+    "updatedAt": "2026-12-07T13:00:00Z",
+    "createdBy": "admin",
+    "updatedBy": "admin"
+  },
+  {
+    "id": "666e8400-e29b-41d4-a716-446655550024",
+    "text": "¿Qué cosa completamente inesperada de mí te sorprende que haga bien?",
+    "category": "Absurdo y Diversión",
+    "version": 1,
+    "createdAt": "2026-12-07T13:00:00Z",
+    "updatedAt": "2026-12-07T13:00:00Z",
+    "createdBy": "admin",
+    "updatedBy": "admin"
+  },
+  {
+    "id": "666e8400-e29b-41d4-a716-446655550025",
+    "text": "Si tuviéramos que robar algo del museo, ¿qué obra maestra robaríamos y por qué?",
+    "category": "Bromas y Risas",
+    "version": 1,
+    "createdAt": "2026-12-07T13:00:00Z",
+    "updatedAt": "2026-12-07T13:00:00Z",
+    "createdBy": "admin",
+    "updatedBy": "admin"
+  }
+]

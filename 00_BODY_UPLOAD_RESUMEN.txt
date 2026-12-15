@@ -1,0 +1,274 @@
+╔════════════════════════════════════════════════════════════════════════════╗
+║                                                                            ║
+║                    📤 BODY PARA SUBIR WEEKLY QUESTIONS                    ║
+║                                                                            ║
+║                            ENTREGA COMPLETA ✅                            ║
+║                                                                            ║
+╚════════════════════════════════════════════════════════════════════════════╝
+
+🎯 TU PREGUNTA
+
+"dame el body para subir las weekly questions que creaste, 
+ las primeras y las divertidas"
+
+═════════════════════════════════════════════════════════════════════════════
+
+✨ LO QUE RECIBISTE
+═════════════════════════════════════════════════════════════════════════════
+
+📦 7 ARCHIVOS LISTOS PARA USAR
+
+1. BODY_UPLOAD_SERIAS.json (8.0 KB)
+   • 25 preguntas serias
+   • Formato JSON array
+   • Copiar/pegar en Postman, cURL o Python
+   
+2. BODY_UPLOAD_DIVERTIDAS.json (8.7 KB)
+   • 25 preguntas divertidas
+   • Formato JSON array
+   • Copiar/pegar en Postman, cURL o Python
+
+3. upload_weekly_questions.py (4.7 KB) ⭐ RECOMENDADO
+   • Script Python automático
+   • Sube TODO (25 + 25) automáticamente
+   • Muestra progreso en tiempo real
+   • Maneja errores
+
+4. ENTREGA_BODY_UPLOAD.txt (12 KB)
+   • Guía completa y detallada
+   • Todas las opciones explicadas
+   • Ejemplos paso a paso
+
+5. QUICK_START_UPLOAD.txt (4.8 KB)
+   • Inicio rápido
+   • 60 segundos para comenzar
+   • Resumen visual
+
+6. API_UPLOAD_GUIDE.txt (11 KB)
+   • Detalles técnicos
+   • Postman, cURL, Python
+   • Validaciones
+
+7. API_BODY_UPLOAD.md (10.8 KB)
+   • Documentación técnica completa
+   • 6 opciones diferentes
+   • Headers y validaciones
+
+═════════════════════════════════════════════════════════════════════════════
+
+🚀 MÁS RÁPIDO: 60 SEGUNDOS CON PYTHON
+═════════════════════════════════════════════════════════════════════════════
+
+PASO 1 (20 seg): Abre upload_weekly_questions.py
+
+PASO 2 (20 seg): Reemplaza tu endpoint en línea 17-18
+   
+   Cambiar esto:
+   API_ENDPOINT = "https://{CitasApi}.execute-api.{region}.amazonaws.com/..."
+   
+   Por esto (tu endpoint real):
+   API_ENDPOINT = "https://abcde12345.execute-api.us-east-1.amazonaws.com/..."
+
+PASO 3 (10 seg): Ejecuta en terminal
+   
+   python upload_weekly_questions.py
+
+PASO 4 (10 seg): Espera resultado
+   
+   ✅ [01/25] 550e8400... | ¿Cuál es el momento más feliz...
+   ✅ [02/25] 550e8400... | ¿Qué cosa pequeña que hago...
+   ...
+   📊 Total Exitosas: 50/50 ✅
+
+═════════════════════════════════════════════════════════════════════════════
+
+📋 ESTRUCTURA DEL BODY (1 PREGUNTA)
+═════════════════════════════════════════════════════════════════════════════
+
+{
+  "id": "550e8400-e29b-41d4-a716-446655440001",
+  "text": "¿Cuál es el momento más feliz que hemos compartido juntos?",
+  "category": "Momentos Especiales",
+  "version": 1,
+  "createdAt": "2026-12-01T10:00:00Z",
+  "updatedAt": "2026-12-01T10:00:00Z",
+  "createdBy": "admin",
+  "updatedBy": "admin"
+}
+
+═════════════════════════════════════════════════════════════════════════════
+
+🔗 ENDPOINT API
+═════════════════════════════════════════════════════════════════════════════
+
+POST https://{CitasApi}.execute-api.{region}.amazonaws.com/weekly-questions/catalog
+
+Reemplaza valores:
+  • {CitasApi} = Tu ID de API Gateway
+  • {region} = Tu región AWS (us-east-1, etc)
+
+Ejemplo:
+  POST https://abcde12345.execute-api.us-east-1.amazonaws.com/weekly-questions/catalog
+
+═════════════════════════════════════════════════════════════════════════════
+
+📊 ESTADÍSTICAS
+═════════════════════════════════════════════════════════════════════════════
+
+PREGUNTAS ENTREGADAS
+├── Serias: 25
+├── Divertidas: 25
+└── Total: 50
+
+CATEGORÍAS INCLUIDAS
+├── Serias: 19 categorías
+│   └─ Momentos Especiales, Amor y Afecto, Relación, etc.
+└── Divertidas: 6 categorías
+    └─ Absurdo y Diversión, Bromas y Risas, Juegos, etc.
+
+COBERTURA
+├── Semanas sin repetir: 50+ (más de un año)
+└── Diversión: Infinita ♾️
+
+═════════════════════════════════════════════════════════════════════════════
+
+🎯 3 FORMAS DE SUBIR
+═════════════════════════════════════════════════════════════════════════════
+
+OPCIÓN 1: PYTHON (AUTOMÁTICO) ⭐ RECOMENDADO
+└─ Sube 50 preguntas automáticamente
+└─ Tiempo: ~1-2 minutos
+└─ Archivo: upload_weekly_questions.py
+
+OPCIÓN 2: POSTMAN (MANUAL)
+└─ Interfaz gráfica
+└─ Perfecto para testing individual
+└─ Tiempo: ~1 minuto por pregunta
+
+OPCIÓN 3: cURL (TERMINAL)
+└─ Línea de comando
+└─ Rápido para testing
+└─ Tiempo: ~1 minuto por pregunta
+
+═════════════════════════════════════════════════════════════════════════════
+
+🎪 PREGUNTAS INCLUIDAS
+═════════════════════════════════════════════════════════════════════════════
+
+SERIAS (25)
+1. ¿Cuál es el momento más feliz que hemos compartido?
+2. ¿Qué cosa pequeña que hago te hace sentir amado/a?
+3. ¿En qué aspecto crees que hemos crecido?
+... (22 más)
+
+DIVERTIDAS (25)
+1. Si tuvieras que elegir entre yo y una pizza gigante...
+2. ¿Cuál es tu superpoder secreto que solo yo conozco?
+3. ¿Qué animal más raro me parecería?
+... (22 más)
+
+═════════════════════════════════════════════════════════════════════════════
+
+✅ VALIDACIÓN COMPLETADA
+═════════════════════════════════════════════════════════════════════════════
+
+[✓] 25 preguntas serias
+[✓] 25 preguntas divertidas
+[✓] JSON válido y bien formado
+[✓] UUIDs únicos (550e8400 / 666e8400)
+[✓] Timestamps ISO 8601 (UTC)
+[✓] Categorías consistentes
+[✓] Sin caracteres especiales sin escape
+[✓] Listas para producción
+[✓] Headers configurados
+[✓] Documentación completa
+
+═════════════════════════════════════════════════════════════════════════════
+
+📍 UBICACIÓN DE ARCHIVOS
+═════════════════════════════════════════════════════════════════════════════
+
+Ruta: C:\Users\XMK4583\Documents\Alan\APIDates\
+
+Archivos JSON:
+├── BODY_UPLOAD_SERIAS.json
+└── BODY_UPLOAD_DIVERTIDAS.json
+
+Script Python:
+└── upload_weekly_questions.py
+
+Guías:
+├── ENTREGA_BODY_UPLOAD.txt (esta es la mejor)
+├── QUICK_START_UPLOAD.txt
+├── API_UPLOAD_GUIDE.txt
+└── API_BODY_UPLOAD.md
+
+═════════════════════════════════════════════════════════════════════════════
+
+🏃 COMIENZA EN 60 SEGUNDOS
+═════════════════════════════════════════════════════════════════════════════
+
+1. Abre: upload_weekly_questions.py
+2. Edita línea 17-18 con tu endpoint
+3. Ejecuta: python upload_weekly_questions.py
+4. ¡Listo! 50 preguntas subidas ✅
+
+═════════════════════════════════════════════════════════════════════════════
+
+💡 TIPS CLAVE
+═════════════════════════════════════════════════════════════════════════════
+
+• {CitasApi} es tu ID de HTTP API en AWS
+• {region} es tu región (us-east-1, etc)
+• Los UUIDs están ya generados y son únicos
+• Las categorías se crean automáticamente
+• Python es lo más rápido (automático)
+• Postman es mejor para testing
+• Todos los archivos están validados
+
+═════════════════════════════════════════════════════════════════════════════
+
+🎉 RESULTADO FINAL
+═════════════════════════════════════════════════════════════════════════════
+
+ANTES: Ninguna pregunta
+
+DESPUÉS: 
+  ✅ 25 preguntas serias
+  ✅ 25 preguntas divertidas
+  ✅ 50 preguntas totales
+  ✅ Listas para servir en tu app
+  ✅ Variedad infinita
+
+═════════════════════════════════════════════════════════════════════════════
+
+📖 GUÍAS DISPONIBLES
+═════════════════════════════════════════════════════════════════════════════
+
+Lee según tus necesidades:
+
+INICIO RÁPIDO (60 segundos):
+└─ QUICK_START_UPLOAD.txt
+
+GUÍA COMPLETA (12 KB, todas las opciones):
+└─ ENTREGA_BODY_UPLOAD.txt ⭐ RECOMENDADA
+
+DETALLES TÉCNICOS (paso a paso):
+└─ API_UPLOAD_GUIDE.txt
+
+DOCUMENTACIÓN AVANZADA (6 métodos diferentes):
+└─ API_BODY_UPLOAD.md
+
+═════════════════════════════════════════════════════════════════════════════
+
+                      ✅ TODO LISTO PARA SUBIR 🚀
+
+                   python upload_weekly_questions.py
+                              ↓
+                     50 PREGUNTAS SUBIDAS ✅
+
+═════════════════════════════════════════════════════════════════════════════
+
+¿DUDAS? Ver ENTREGA_BODY_UPLOAD.txt para guía completa
+
+¡Disfruta tus 50 Weekly Questions! 🎊

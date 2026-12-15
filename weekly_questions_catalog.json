@@ -1,0 +1,254 @@
+{
+  "questions": [
+    {
+      "id": "550e8400-e29b-41d4-a716-446655440001",
+      "text": "¿Cuál es el momento más feliz que hemos compartido juntos hasta ahora?",
+      "category": "Momentos Especiales",
+      "version": 1,
+      "createdAt": "2026-12-01T10:00:00Z",
+      "updatedAt": "2026-12-01T10:00:00Z",
+      "createdBy": "admin",
+      "updatedBy": "admin"
+    },
+    {
+      "id": "550e8400-e29b-41d4-a716-446655440002",
+      "text": "¿Qué cosa pequeña que hago te hace sentir amado/a?",
+      "category": "Amor y Afecto",
+      "version": 1,
+      "createdAt": "2026-12-01T10:00:00Z",
+      "updatedAt": "2026-12-01T10:00:00Z",
+      "createdBy": "admin",
+      "updatedBy": "admin"
+    },
+    {
+      "id": "550e8400-e29b-41d4-a716-446655440003",
+      "text": "¿En qué aspecto crees que hemos crecido como pareja?",
+      "category": "Relación",
+      "version": 1,
+      "createdAt": "2026-12-01T10:00:00Z",
+      "updatedAt": "2026-12-01T10:00:00Z",
+      "createdBy": "admin",
+      "updatedBy": "admin"
+    },
+    {
+      "id": "550e8400-e29b-41d4-a716-446655440004",
+      "text": "¿Cuál fue el primer detalle que notaste de mí que te gustó?",
+      "category": "Principios",
+      "version": 1,
+      "createdAt": "2026-12-01T10:00:00Z",
+      "updatedAt": "2026-12-01T10:00:00Z",
+      "createdBy": "admin",
+      "updatedBy": "admin"
+    },
+    {
+      "id": "550e8400-e29b-41d4-a716-446655440005",
+      "text": "¿Qué sueño o meta compartida te emociona más lograr conmigo?",
+      "category": "Futuro",
+      "version": 1,
+      "createdAt": "2026-12-01T10:00:00Z",
+      "updatedAt": "2026-12-01T10:00:00Z",
+      "createdBy": "admin",
+      "updatedBy": "admin"
+    },
+    {
+      "id": "550e8400-e29b-41d4-a716-446655440006",
+      "text": "¿Cómo podrías sentirte más apoyo de mi parte en las cosas que son importantes para ti?",
+      "category": "Apoyo",
+      "version": 1,
+      "createdAt": "2026-12-01T10:00:00Z",
+      "updatedAt": "2026-12-01T10:00:00Z",
+      "createdBy": "admin",
+      "updatedBy": "admin"
+    },
+    {
+      "id": "550e8400-e29b-41d4-a716-446655440007",
+      "text": "¿Cuál es tu regalo favorito que me hayas dado y por qué?",
+      "category": "Regalos",
+      "version": 1,
+      "createdAt": "2026-12-01T10:00:00Z",
+      "updatedAt": "2026-12-01T10:00:00Z",
+      "createdBy": "admin",
+      "updatedBy": "admin"
+    },
+    {
+      "id": "550e8400-e29b-41d4-a716-446655440008",
+      "text": "¿Qué cosa de mi personalidad te desafía pero también te hace crecer?",
+      "category": "Crecimiento Personal",
+      "version": 1,
+      "createdAt": "2026-12-01T10:00:00Z",
+      "updatedAt": "2026-12-01T10:00:00Z",
+      "createdBy": "admin",
+      "updatedBy": "admin"
+    },
+    {
+      "id": "550e8400-e29b-41d4-a716-446655440009",
+      "text": "¿Cuál es tu comida favorita conmigo y qué hace especial ese momento?",
+      "category": "Experiencias",
+      "version": 1,
+      "createdAt": "2026-12-01T10:00:00Z",
+      "updatedAt": "2026-12-01T10:00:00Z",
+      "createdBy": "admin",
+      "updatedBy": "admin"
+    },
+    {
+      "id": "550e8400-e29b-41d4-a716-446655440010",
+      "text": "¿Cuándo fue la última vez que hiciste algo que hizo reír a tu pareja sin esperar nada a cambio?",
+      "category": "Generosidad",
+      "version": 1,
+      "createdAt": "2026-12-01T10:00:00Z",
+      "updatedAt": "2026-12-01T10:00:00Z",
+      "createdBy": "admin",
+      "updatedBy": "admin"
+    },
+    {
+      "id": "550e8400-e29b-41d4-a716-446655440011",
+      "text": "¿Qué acto de bondad de mi parte te ha tocado el corazón?",
+      "category": "Amor y Afecto",
+      "version": 1,
+      "createdAt": "2026-12-01T10:00:00Z",
+      "updatedAt": "2026-12-01T10:00:00Z",
+      "createdBy": "admin",
+      "updatedBy": "admin"
+    },
+    {
+      "id": "550e8400-e29b-41d4-a716-446655440012",
+      "text": "¿Cómo te gustaría que celebremos nuestro próximo aniversario?",
+      "category": "Celebraciones",
+      "version": 1,
+      "createdAt": "2026-12-01T10:00:00Z",
+      "updatedAt": "2026-12-01T10:00:00Z",
+      "createdBy": "admin",
+      "updatedBy": "admin"
+    },
+    {
+      "id": "550e8400-e29b-41d4-a716-446655440013",
+      "text": "¿Cuál es una cualidad mía que nunca valoré lo suficiente pero que tú has notado?",
+      "category": "Apreciación",
+      "version": 1,
+      "createdAt": "2026-12-01T10:00:00Z",
+      "updatedAt": "2026-12-01T10:00:00Z",
+      "createdBy": "admin",
+      "updatedBy": "admin"
+    },
+    {
+      "id": "550e8400-e29b-41d4-a716-446655440014",
+      "text": "¿Cuál es el mejor consejo que me has dado y cómo me ha ayudado?",
+      "category": "Apoyo",
+      "version": 1,
+      "createdAt": "2026-12-01T10:00:00Z",
+      "updatedAt": "2026-12-01T10:00:00Z",
+      "createdBy": "admin",
+      "updatedBy": "admin"
+    },
+    {
+      "id": "550e8400-e29b-41d4-a716-446655440015",
+      "text": "¿Qué aventura o viaje te gustaría hacer conmigo este año?",
+      "category": "Aventuras",
+      "version": 1,
+      "createdAt": "2026-12-01T10:00:00Z",
+      "updatedAt": "2026-12-01T10:00:00Z",
+      "createdBy": "admin",
+      "updatedBy": "admin"
+    },
+    {
+      "id": "550e8400-e29b-41d4-a716-446655440016",
+      "text": "¿Cuál es el momento del día en el que más disfrutas estar conmigo?",
+      "category": "Momentos Especiales",
+      "version": 1,
+      "createdAt": "2026-12-01T10:00:00Z",
+      "updatedAt": "2026-12-01T10:00:00Z",
+      "createdBy": "admin",
+      "updatedBy": "admin"
+    },
+    {
+      "id": "550e8400-e29b-41d4-a716-446655440017",
+      "text": "¿Cómo hemos superado la discusión más grande que hemos tenido?",
+      "category": "Conflicto y Resolución",
+      "version": 1,
+      "createdAt": "2026-12-01T10:00:00Z",
+      "updatedAt": "2026-12-01T10:00:00Z",
+      "createdBy": "admin",
+      "updatedBy": "admin"
+    },
+    {
+      "id": "550e8400-e29b-41d4-a716-446655440018",
+      "text": "¿Qué cosa nueva has aprendido sobre ti mismo/a a través de nuestra relación?",
+      "category": "Crecimiento Personal",
+      "version": 1,
+      "createdAt": "2026-12-01T10:00:00Z",
+      "updatedAt": "2026-12-01T10:00:00Z",
+      "createdBy": "admin",
+      "updatedBy": "admin"
+    },
+    {
+      "id": "550e8400-e29b-41d4-a716-446655440019",
+      "text": "¿Cuál es tu lenguaje del amor preferido (palabras, tiempo, regalos, actos, toque)?",
+      "category": "Amor y Afecto",
+      "version": 1,
+      "createdAt": "2026-12-01T10:00:00Z",
+      "updatedAt": "2026-12-01T10:00:00Z",
+      "createdBy": "admin",
+      "updatedBy": "admin"
+    },
+    {
+      "id": "550e8400-e29b-41d4-a716-446655440020",
+      "text": "¿Qué característica de mi familia respetas y te gustaría que tuviéramos juntos?",
+      "category": "Familia",
+      "version": 1,
+      "createdAt": "2026-12-01T10:00:00Z",
+      "updatedAt": "2026-12-01T10:00:00Z",
+      "createdBy": "admin",
+      "updatedBy": "admin"
+    },
+    {
+      "id": "550e8400-e29b-41d4-a716-446655440021",
+      "text": "¿Cuál es la tradición que más te gustaría que estableciéramos como pareja?",
+      "category": "Tradiciones",
+      "version": 1,
+      "createdAt": "2026-12-01T10:00:00Z",
+      "updatedAt": "2026-12-01T10:00:00Z",
+      "createdBy": "admin",
+      "updatedBy": "admin"
+    },
+    {
+      "id": "550e8400-e29b-41d4-a716-446655440022",
+      "text": "¿Cómo podrías sorprenderme esta semana de forma que sé que realmente me conoces?",
+      "category": "Sorpresas",
+      "version": 1,
+      "createdAt": "2026-12-01T10:00:00Z",
+      "updatedAt": "2026-12-01T10:00:00Z",
+      "createdBy": "admin",
+      "updatedBy": "admin"
+    },
+    {
+      "id": "550e8400-e29b-41d4-a716-446655440023",
+      "text": "¿Cuál es el sacrificio que has hecho por mí que más he apreciado?",
+      "category": "Sacrificio",
+      "version": 1,
+      "createdAt": "2026-12-01T10:00:00Z",
+      "updatedAt": "2026-12-01T10:00:00Z",
+      "createdBy": "admin",
+      "updatedBy": "admin"
+    },
+    {
+      "id": "550e8400-e29b-41d4-a716-446655440024",
+      "text": "¿Qué cosa te hace sentir más seguro/a en nuestra relación?",
+      "category": "Seguridad",
+      "version": 1,
+      "createdAt": "2026-12-01T10:00:00Z",
+      "updatedAt": "2026-12-01T10:00:00Z",
+      "createdBy": "admin",
+      "updatedBy": "admin"
+    },
+    {
+      "id": "550e8400-e29b-41d4-a716-446655440025",
+      "text": "¿Cuál es la próxima fase de nuestra relación de la que estás más emocionado/a?",
+      "category": "Futuro",
+      "version": 1,
+      "createdAt": "2026-12-01T10:00:00Z",
+      "updatedAt": "2026-12-01T10:00:00Z",
+      "createdBy": "admin",
+      "updatedBy": "admin"
+    }
+  ]
+}

@@ -1,0 +1,254 @@
+{
+  "funny_questions": [
+    {
+      "id": "666e8400-e29b-41d4-a716-446655550001",
+      "text": "Si tuvieras que elegir entre yo y una pizza gigante, ¿cuántas rodajas debería tener para ganarte?",
+      "category": "Absurdo y Diversión",
+      "version": 1,
+      "createdAt": "2026-12-07T13:00:00Z",
+      "updatedAt": "2026-12-07T13:00:00Z",
+      "createdBy": "admin",
+      "updatedBy": "admin"
+    },
+    {
+      "id": "666e8400-e29b-41d4-a716-446655550002",
+      "text": "¿Cuál es tu superpoder secreto que solo yo conozco?",
+      "category": "Absurdo y Diversión",
+      "version": 1,
+      "createdAt": "2026-12-07T13:00:00Z",
+      "updatedAt": "2026-12-07T13:00:00Z",
+      "createdBy": "admin",
+      "updatedBy": "admin"
+    },
+    {
+      "id": "666e8400-e29b-41d4-a716-446655550003",
+      "text": "Si fuéramos personajes de un videojuego, ¿cuál sería tu rol? (guerrero, mago, pícaro, sanador, etc.)",
+      "category": "Juegos y Fantasía",
+      "version": 1,
+      "createdAt": "2026-12-07T13:00:00Z",
+      "updatedAt": "2026-12-07T13:00:00Z",
+      "createdBy": "admin",
+      "updatedBy": "admin"
+    },
+    {
+      "id": "666e8400-e29b-41d4-a716-446655550004",
+      "text": "¿Qué habilidad completamente inútil me enseñarías si tuvieras que elegir una?",
+      "category": "Absurdo y Diversión",
+      "version": 1,
+      "createdAt": "2026-12-07T13:00:00Z",
+      "updatedAt": "2026-12-07T13:00:00Z",
+      "createdBy": "admin",
+      "updatedBy": "admin"
+    },
+    {
+      "id": "666e8400-e29b-41d4-a716-446655550005",
+      "text": "Si pudieras teletransportarte a cualquier lugar ahora mismo, ¿a dónde iríamos y qué haríamos allí?",
+      "category": "Fantasía y Aventura",
+      "version": 1,
+      "createdAt": "2026-12-07T13:00:00Z",
+      "updatedAt": "2026-12-07T13:00:00Z",
+      "createdBy": "admin",
+      "updatedBy": "admin"
+    },
+    {
+      "id": "666e8400-e29b-41d4-a716-446655550006",
+      "text": "¿Cuál es el animal más raro al que me parecería si tuviera que elegir uno? ¿Y por qué?",
+      "category": "Absurdo y Diversión",
+      "version": 1,
+      "createdAt": "2026-12-07T13:00:00Z",
+      "updatedAt": "2026-12-07T13:00:00Z",
+      "createdBy": "admin",
+      "updatedBy": "admin"
+    },
+    {
+      "id": "666e8400-e29b-41d4-a716-446655550007",
+      "text": "Si tuviéramos que sobrevivir 24 horas en una isla desierta, ¿qué 3 cosas traerías? (no agua ni comida)",
+      "category": "Fantasía y Aventura",
+      "version": 1,
+      "createdAt": "2026-12-07T13:00:00Z",
+      "updatedAt": "2026-12-07T13:00:00Z",
+      "createdBy": "admin",
+      "updatedBy": "admin"
+    },
+    {
+      "id": "666e8400-e29b-41d4-a716-446655550008",
+      "text": "¿Cuál es el nombre más ridículo que me has puesto en secreto?",
+      "category": "Bromas y Risas",
+      "version": 1,
+      "createdAt": "2026-12-07T13:00:00Z",
+      "updatedAt": "2026-12-07T13:00:00Z",
+      "createdBy": "admin",
+      "updatedBy": "admin"
+    },
+    {
+      "id": "666e8400-e29b-41d4-a716-446655550009",
+      "text": "Si pudieras tener una cola de cualquier animal, ¿cuál elegirías y qué harías con ella?",
+      "category": "Absurdo y Diversión",
+      "version": 1,
+      "createdAt": "2026-12-07T13:00:00Z",
+      "updatedAt": "2026-12-07T13:00:00Z",
+      "createdBy": "admin",
+      "updatedBy": "admin"
+    },
+    {
+      "id": "666e8400-e29b-41d4-a716-446655550010",
+      "text": "¿Cuál es el superpoder que todos creen que tengo pero que en realidad es una mentira ridícula?",
+      "category": "Bromas y Risas",
+      "version": 1,
+      "createdAt": "2026-12-07T13:00:00Z",
+      "updatedAt": "2026-12-07T13:00:00Z",
+      "createdBy": "admin",
+      "updatedBy": "admin"
+    },
+    {
+      "id": "666e8400-e29b-41d4-a716-446655550011",
+      "text": "Si fueras una comida, ¿cuál serías y cómo me comerías?",
+      "category": "Absurdo y Diversión",
+      "version": 1,
+      "createdAt": "2026-12-07T13:00:00Z",
+      "updatedAt": "2026-12-07T13:00:00Z",
+      "createdBy": "admin",
+      "updatedBy": "admin"
+    },
+    {
+      "id": "666e8400-e29b-41d4-a716-446655550012",
+      "text": "¿Qué baile completamente vergonzoso te atraparía haciendo si nadie te viera?",
+      "category": "Bromas y Risas",
+      "version": 1,
+      "createdAt": "2026-12-07T13:00:00Z",
+      "updatedAt": "2026-12-07T13:00:00Z",
+      "createdBy": "admin",
+      "updatedBy": "admin"
+    },
+    {
+      "id": "666e8400-e29b-41d4-a716-446655550013",
+      "text": "Si pudieras vivir en cualquier película, serie o videojuego, ¿cuál sería y qué papel tendrías?",
+      "category": "Juegos y Fantasía",
+      "version": 1,
+      "createdAt": "2026-12-07T13:00:00Z",
+      "updatedAt": "2026-12-07T13:00:00Z",
+      "createdBy": "admin",
+      "updatedBy": "admin"
+    },
+    {
+      "id": "666e8400-e29b-41d4-a716-446655550014",
+      "text": "¿Cuál es el supuesto talento oculto que tengo que nadie cree que sea real?",
+      "category": "Bromas y Risas",
+      "version": 1,
+      "createdAt": "2026-12-07T13:00:00Z",
+      "updatedAt": "2026-12-07T13:00:00Z",
+      "createdBy": "admin",
+      "updatedBy": "admin"
+    },
+    {
+      "id": "666e8400-e29b-41d4-a716-446655550015",
+      "text": "Si tuvieras que ser un meme, ¿cuál serías y por qué?",
+      "category": "Absurdo y Diversión",
+      "version": 1,
+      "createdAt": "2026-12-07T13:00:00Z",
+      "updatedAt": "2026-12-07T13:00:00Z",
+      "createdBy": "admin",
+      "updatedBy": "admin"
+    },
+    {
+      "id": "666e8400-e29b-41d4-a716-446655550016",
+      "text": "¿Cuál es el hábito más raro que tengo que solo tú has notado?",
+      "category": "Observación Divertida",
+      "version": 1,
+      "createdAt": "2026-12-07T13:00:00Z",
+      "updatedAt": "2026-12-07T13:00:00Z",
+      "createdBy": "admin",
+      "updatedBy": "admin"
+    },
+    {
+      "id": "666e8400-e29b-41d4-a716-446655550017",
+      "text": "Si pudieras elegir una voz de celebridad para hacer una anunciación importante, ¿a quién elegirías?",
+      "category": "Absurdo y Diversión",
+      "version": 1,
+      "createdAt": "2026-12-07T13:00:00Z",
+      "updatedAt": "2026-12-07T13:00:00Z",
+      "createdBy": "admin",
+      "updatedBy": "admin"
+    },
+    {
+      "id": "666e8400-e29b-41d4-a716-446655550018",
+      "text": "¿Qué cosa completamente inútil me has sorprendido ser bueno/a haciendo?",
+      "category": "Observación Divertida",
+      "version": 1,
+      "createdAt": "2026-12-07T13:00:00Z",
+      "updatedAt": "2026-12-07T13:00:00Z",
+      "createdBy": "admin",
+      "updatedBy": "admin"
+    },
+    {
+      "id": "666e8400-e29b-41d4-a716-446655550019",
+      "text": "Si fuera Día de Muertos y tuvieras que hablable a mi difunto yo, ¿qué me dirías? (sé creativo/a y absurdo/a)",
+      "category": "Absurdo y Diversión",
+      "version": 1,
+      "createdAt": "2026-12-07T13:00:00Z",
+      "updatedAt": "2026-12-07T13:00:00Z",
+      "createdBy": "admin",
+      "updatedBy": "admin"
+    },
+    {
+      "id": "666e8400-e29b-41d4-a716-446655550020",
+      "text": "¿Cuál sería el nombre y la descripción de tu propia religión si tuvieras que crear una donde yo sea una deidad?",
+      "category": "Absurdo y Diversión",
+      "version": 1,
+      "createdAt": "2026-12-07T13:00:00Z",
+      "updatedAt": "2026-12-07T13:00:00Z",
+      "createdBy": "admin",
+      "updatedBy": "admin"
+    },
+    {
+      "id": "666e8400-e29b-41d4-a716-446655550021",
+      "text": "Si tuvieras que escribir un libro de ficción sobre nosotros, ¿cuál sería el título más absurdo?",
+      "category": "Fantasía y Aventura",
+      "version": 1,
+      "createdAt": "2026-12-07T13:00:00Z",
+      "updatedAt": "2026-12-07T13:00:00Z",
+      "createdBy": "admin",
+      "updatedBy": "admin"
+    },
+    {
+      "id": "666e8400-e29b-41d4-a716-446655550022",
+      "text": "¿Qué soy según tu paladar: más dulce, salado, amargo o picante?",
+      "category": "Absurdo y Diversión",
+      "version": 1,
+      "createdAt": "2026-12-07T13:00:00Z",
+      "updatedAt": "2026-12-07T13:00:00Z",
+      "createdBy": "admin",
+      "updatedBy": "admin"
+    },
+    {
+      "id": "666e8400-e29b-41d4-a716-446655550023",
+      "text": "Si tuvieras que crearme una canción de rap sobre mis habilidades (reales o imaginarias), ¿cuál sería el primer verso?",
+      "category": "Bromas y Risas",
+      "version": 1,
+      "createdAt": "2026-12-07T13:00:00Z",
+      "updatedAt": "2026-12-07T13:00:00Z",
+      "createdBy": "admin",
+      "updatedBy": "admin"
+    },
+    {
+      "id": "666e8400-e29b-41d4-a716-446655550024",
+      "text": "¿En qué videojuego oldschool crees que yo sería un NPC (personaje no jugable) memorable?",
+      "category": "Juegos y Fantasía",
+      "version": 1,
+      "createdAt": "2026-12-07T13:00:00Z",
+      "updatedAt": "2026-12-07T13:00:00Z",
+      "createdBy": "admin",
+      "updatedBy": "admin"
+    },
+    {
+      "id": "666e8400-e29b-41d4-a716-446655550025",
+      "text": "¿Cuál es la probabilidad que tengo de conquistar al mundo en los próximos 5 años?",
+      "category": "Absurdo y Diversión",
+      "version": 1,
+      "createdAt": "2026-12-07T13:00:00Z",
+      "updatedAt": "2026-12-07T13:00:00Z",
+      "createdBy": "admin",
+      "updatedBy": "admin"
+    }
+  ]
+}

@@ -1,0 +1,404 @@
+{
+  "WeeklyQuestionsTable": [
+    {
+      "PutRequest": {
+        "Item": {
+          "PK": {"S": "CATALOG"},
+          "SK": {"S": "QUESTION#550e8400-e29b-41d4-a716-446655440001"},
+          "id": {"S": "550e8400-e29b-41d4-a716-446655440001"},
+          "text": {"S": "¿Cuál es el momento más feliz que hemos compartido juntos hasta ahora?"},
+          "category": {"S": "Momentos Especiales"},
+          "version": {"N": "1"},
+          "createdAt": {"S": "2026-12-01T10:00:00Z"},
+          "updatedAt": {"S": "2026-12-01T10:00:00Z"},
+          "createdBy": {"S": "admin"},
+          "updatedBy": {"S": "admin"}
+        }
+      }
+    },
+    {
+      "PutRequest": {
+        "Item": {
+          "PK": {"S": "CATALOG"},
+          "SK": {"S": "QUESTION#550e8400-e29b-41d4-a716-446655440002"},
+          "id": {"S": "550e8400-e29b-41d4-a716-446655440002"},
+          "text": {"S": "¿Qué cosa pequeña que hago te hace sentir amado/a?"},
+          "category": {"S": "Amor y Afecto"},
+          "version": {"N": "1"},
+          "createdAt": {"S": "2026-12-01T10:00:00Z"},
+          "updatedAt": {"S": "2026-12-01T10:00:00Z"},
+          "createdBy": {"S": "admin"},
+          "updatedBy": {"S": "admin"}
+        }
+      }
+    },
+    {
+      "PutRequest": {
+        "Item": {
+          "PK": {"S": "CATALOG"},
+          "SK": {"S": "QUESTION#550e8400-e29b-41d4-a716-446655440003"},
+          "id": {"S": "550e8400-e29b-41d4-a716-446655440003"},
+          "text": {"S": "¿En qué aspecto crees que hemos crecido como pareja?"},
+          "category": {"S": "Relación"},
+          "version": {"N": "1"},
+          "createdAt": {"S": "2026-12-01T10:00:00Z"},
+          "updatedAt": {"S": "2026-12-01T10:00:00Z"},
+          "createdBy": {"S": "admin"},
+          "updatedBy": {"S": "admin"}
+        }
+      }
+    },
+    {
+      "PutRequest": {
+        "Item": {
+          "PK": {"S": "CATALOG"},
+          "SK": {"S": "QUESTION#550e8400-e29b-41d4-a716-446655440004"},
+          "id": {"S": "550e8400-e29b-41d4-a716-446655440004"},
+          "text": {"S": "¿Cuál fue el primer detalle que notaste de mí que te gustó?"},
+          "category": {"S": "Principios"},
+          "version": {"N": "1"},
+          "createdAt": {"S": "2026-12-01T10:00:00Z"},
+          "updatedAt": {"S": "2026-12-01T10:00:00Z"},
+          "createdBy": {"S": "admin"},
+          "updatedBy": {"S": "admin"}
+        }
+      }
+    },
+    {
+      "PutRequest": {
+        "Item": {
+          "PK": {"S": "CATALOG"},
+          "SK": {"S": "QUESTION#550e8400-e29b-41d4-a716-446655440005"},
+          "id": {"S": "550e8400-e29b-41d4-a716-446655440005"},
+          "text": {"S": "¿Qué sueño o meta compartida te emociona más lograr conmigo?"},
+          "category": {"S": "Futuro"},
+          "version": {"N": "1"},
+          "createdAt": {"S": "2026-12-01T10:00:00Z"},
+          "updatedAt": {"S": "2026-12-01T10:00:00Z"},
+          "createdBy": {"S": "admin"},
+          "updatedBy": {"S": "admin"}
+        }
+      }
+    },
+    {
+      "PutRequest": {
+        "Item": {
+          "PK": {"S": "CATALOG"},
+          "SK": {"S": "QUESTION#550e8400-e29b-41d4-a716-446655440006"},
+          "id": {"S": "550e8400-e29b-41d4-a716-446655440006"},
+          "text": {"S": "¿Cómo podrías sentirte más apoyo de mi parte en las cosas que son importantes para ti?"},
+          "category": {"S": "Apoyo"},
+          "version": {"N": "1"},
+          "createdAt": {"S": "2026-12-01T10:00:00Z"},
+          "updatedAt": {"S": "2026-12-01T10:00:00Z"},
+          "createdBy": {"S": "admin"},
+          "updatedBy": {"S": "admin"}
+        }
+      }
+    },
+    {
+      "PutRequest": {
+        "Item": {
+          "PK": {"S": "CATALOG"},
+          "SK": {"S": "QUESTION#550e8400-e29b-41d4-a716-446655440007"},
+          "id": {"S": "550e8400-e29b-41d4-a716-446655440007"},
+          "text": {"S": "¿Cuál es tu regalo favorito que me hayas dado y por qué?"},
+          "category": {"S": "Regalos"},
+          "version": {"N": "1"},
+          "createdAt": {"S": "2026-12-01T10:00:00Z"},
+          "updatedAt": {"S": "2026-12-01T10:00:00Z"},
+          "createdBy": {"S": "admin"},
+          "updatedBy": {"S": "admin"}
+        }
+      }
+    },
+    {
+      "PutRequest": {
+        "Item": {
+          "PK": {"S": "CATALOG"},
+          "SK": {"S": "QUESTION#550e8400-e29b-41d4-a716-446655440008"},
+          "id": {"S": "550e8400-e29b-41d4-a716-446655440008"},
+          "text": {"S": "¿Qué cosa de mi personalidad te desafía pero también te hace crecer?"},
+          "category": {"S": "Crecimiento Personal"},
+          "version": {"N": "1"},
+          "createdAt": {"S": "2026-12-01T10:00:00Z"},
+          "updatedAt": {"S": "2026-12-01T10:00:00Z"},
+          "createdBy": {"S": "admin"},
+          "updatedBy": {"S": "admin"}
+        }
+      }
+    },
+    {
+      "PutRequest": {
+        "Item": {
+          "PK": {"S": "CATALOG"},
+          "SK": {"S": "QUESTION#550e8400-e29b-41d4-a716-446655440009"},
+          "id": {"S": "550e8400-e29b-41d4-a716-446655440009"},
+          "text": {"S": "¿Cuál es tu comida favorita conmigo y qué hace especial ese momento?"},
+          "category": {"S": "Experiencias"},
+          "version": {"N": "1"},
+          "createdAt": {"S": "2026-12-01T10:00:00Z"},
+          "updatedAt": {"S": "2026-12-01T10:00:00Z"},
+          "createdBy": {"S": "admin"},
+          "updatedBy": {"S": "admin"}
+        }
+      }
+    },
+    {
+      "PutRequest": {
+        "Item": {
+          "PK": {"S": "CATALOG"},
+          "SK": {"S": "QUESTION#550e8400-e29b-41d4-a716-446655440010"},
+          "id": {"S": "550e8400-e29b-41d4-a716-446655440010"},
+          "text": {"S": "¿Cuándo fue la última vez que hiciste algo que hizo reír a tu pareja sin esperar nada a cambio?"},
+          "category": {"S": "Generosidad"},
+          "version": {"N": "1"},
+          "createdAt": {"S": "2026-12-01T10:00:00Z"},
+          "updatedAt": {"S": "2026-12-01T10:00:00Z"},
+          "createdBy": {"S": "admin"},
+          "updatedBy": {"S": "admin"}
+        }
+      }
+    },
+    {
+      "PutRequest": {
+        "Item": {
+          "PK": {"S": "CATALOG"},
+          "SK": {"S": "QUESTION#550e8400-e29b-41d4-a716-446655440011"},
+          "id": {"S": "550e8400-e29b-41d4-a716-446655440011"},
+          "text": {"S": "¿Qué acto de bondad de mi parte te ha tocado el corazón?"},
+          "category": {"S": "Amor y Afecto"},
+          "version": {"N": "1"},
+          "createdAt": {"S": "2026-12-01T10:00:00Z"},
+          "updatedAt": {"S": "2026-12-01T10:00:00Z"},
+          "createdBy": {"S": "admin"},
+          "updatedBy": {"S": "admin"}
+        }
+      }
+    },
+    {
+      "PutRequest": {
+        "Item": {
+          "PK": {"S": "CATALOG"},
+          "SK": {"S": "QUESTION#550e8400-e29b-41d4-a716-446655440012"},
+          "id": {"S": "550e8400-e29b-41d4-a716-446655440012"},
+          "text": {"S": "¿Cómo te gustaría que celebremos nuestro próximo aniversario?"},
+          "category": {"S": "Celebraciones"},
+          "version": {"N": "1"},
+          "createdAt": {"S": "2026-12-01T10:00:00Z"},
+          "updatedAt": {"S": "2026-12-01T10:00:00Z"},
+          "createdBy": {"S": "admin"},
+          "updatedBy": {"S": "admin"}
+        }
+      }
+    },
+    {
+      "PutRequest": {
+        "Item": {
+          "PK": {"S": "CATALOG"},
+          "SK": {"S": "QUESTION#550e8400-e29b-41d4-a716-446655440013"},
+          "id": {"S": "550e8400-e29b-41d4-a716-446655440013"},
+          "text": {"S": "¿Cuál es una cualidad mía que nunca valoré lo suficiente pero que tú has notado?"},
+          "category": {"S": "Apreciación"},
+          "version": {"N": "1"},
+          "createdAt": {"S": "2026-12-01T10:00:00Z"},
+          "updatedAt": {"S": "2026-12-01T10:00:00Z"},
+          "createdBy": {"S": "admin"},
+          "updatedBy": {"S": "admin"}
+        }
+      }
+    },
+    {
+      "PutRequest": {
+        "Item": {
+          "PK": {"S": "CATALOG"},
+          "SK": {"S": "QUESTION#550e8400-e29b-41d4-a716-446655440014"},
+          "id": {"S": "550e8400-e29b-41d4-a716-446655440014"},
+          "text": {"S": "¿Cuál es el mejor consejo que me has dado y cómo me ha ayudado?"},
+          "category": {"S": "Apoyo"},
+          "version": {"N": "1"},
+          "createdAt": {"S": "2026-12-01T10:00:00Z"},
+          "updatedAt": {"S": "2026-12-01T10:00:00Z"},
+          "createdBy": {"S": "admin"},
+          "updatedBy": {"S": "admin"}
+        }
+      }
+    },
+    {
+      "PutRequest": {
+        "Item": {
+          "PK": {"S": "CATALOG"},
+          "SK": {"S": "QUESTION#550e8400-e29b-41d4-a716-446655440015"},
+          "id": {"S": "550e8400-e29b-41d4-a716-446655440015"},
+          "text": {"S": "¿Qué aventura o viaje te gustaría hacer conmigo este año?"},
+          "category": {"S": "Aventuras"},
+          "version": {"N": "1"},
+          "createdAt": {"S": "2026-12-01T10:00:00Z"},
+          "updatedAt": {"S": "2026-12-01T10:00:00Z"},
+          "createdBy": {"S": "admin"},
+          "updatedBy": {"S": "admin"}
+        }
+      }
+    },
+    {
+      "PutRequest": {
+        "Item": {
+          "PK": {"S": "CATALOG"},
+          "SK": {"S": "QUESTION#550e8400-e29b-41d4-a716-446655440016"},
+          "id": {"S": "550e8400-e29b-41d4-a716-446655440016"},
+          "text": {"S": "¿Cuál es el momento del día en el que más disfrutas estar conmigo?"},
+          "category": {"S": "Momentos Especiales"},
+          "version": {"N": "1"},
+          "createdAt": {"S": "2026-12-01T10:00:00Z"},
+          "updatedAt": {"S": "2026-12-01T10:00:00Z"},
+          "createdBy": {"S": "admin"},
+          "updatedBy": {"S": "admin"}
+        }
+      }
+    },
+    {
+      "PutRequest": {
+        "Item": {
+          "PK": {"S": "CATALOG"},
+          "SK": {"S": "QUESTION#550e8400-e29b-41d4-a716-446655440017"},
+          "id": {"S": "550e8400-e29b-41d4-a716-446655440017"},
+          "text": {"S": "¿Cómo hemos superado la discusión más grande que hemos tenido?"},
+          "category": {"S": "Conflicto y Resolución"},
+          "version": {"N": "1"},
+          "createdAt": {"S": "2026-12-01T10:00:00Z"},
+          "updatedAt": {"S": "2026-12-01T10:00:00Z"},
+          "createdBy": {"S": "admin"},
+          "updatedBy": {"S": "admin"}
+        }
+      }
+    },
+    {
+      "PutRequest": {
+        "Item": {
+          "PK": {"S": "CATALOG"},
+          "SK": {"S": "QUESTION#550e8400-e29b-41d4-a716-446655440018"},
+          "id": {"S": "550e8400-e29b-41d4-a716-446655440018"},
+          "text": {"S": "¿Qué cosa nueva has aprendido sobre ti mismo/a a través de nuestra relación?"},
+          "category": {"S": "Crecimiento Personal"},
+          "version": {"N": "1"},
+          "createdAt": {"S": "2026-12-01T10:00:00Z"},
+          "updatedAt": {"S": "2026-12-01T10:00:00Z"},
+          "createdBy": {"S": "admin"},
+          "updatedBy": {"S": "admin"}
+        }
+      }
+    },
+    {
+      "PutRequest": {
+        "Item": {
+          "PK": {"S": "CATALOG"},
+          "SK": {"S": "QUESTION#550e8400-e29b-41d4-a716-446655440019"},
+          "id": {"S": "550e8400-e29b-41d4-a716-446655440019"},
+          "text": {"S": "¿Cuál es tu lenguaje del amor preferido (palabras, tiempo, regalos, actos, toque)?"},
+          "category": {"S": "Amor y Afecto"},
+          "version": {"N": "1"},
+          "createdAt": {"S": "2026-12-01T10:00:00Z"},
+          "updatedAt": {"S": "2026-12-01T10:00:00Z"},
+          "createdBy": {"S": "admin"},
+          "updatedBy": {"S": "admin"}
+        }
+      }
+    },
+    {
+      "PutRequest": {
+        "Item": {
+          "PK": {"S": "CATALOG"},
+          "SK": {"S": "QUESTION#550e8400-e29b-41d4-a716-446655440020"},
+          "id": {"S": "550e8400-e29b-41d4-a716-446655440020"},
+          "text": {"S": "¿Qué característica de mi familia respetas y te gustaría que tuviéramos juntos?"},
+          "category": {"S": "Familia"},
+          "version": {"N": "1"},
+          "createdAt": {"S": "2026-12-01T10:00:00Z"},
+          "updatedAt": {"S": "2026-12-01T10:00:00Z"},
+          "createdBy": {"S": "admin"},
+          "updatedBy": {"S": "admin"}
+        }
+      }
+    },
+    {
+      "PutRequest": {
+        "Item": {
+          "PK": {"S": "CATALOG"},
+          "SK": {"S": "QUESTION#550e8400-e29b-41d4-a716-446655440021"},
+          "id": {"S": "550e8400-e29b-41d4-a716-446655440021"},
+          "text": {"S": "¿Cuál es la tradición que más te gustaría que estableciéramos como pareja?"},
+          "category": {"S": "Tradiciones"},
+          "version": {"N": "1"},
+          "createdAt": {"S": "2026-12-01T10:00:00Z"},
+          "updatedAt": {"S": "2026-12-01T10:00:00Z"},
+          "createdBy": {"S": "admin"},
+          "updatedBy": {"S": "admin"}
+        }
+      }
+    },
+    {
+      "PutRequest": {
+        "Item": {
+          "PK": {"S": "CATALOG"},
+          "SK": {"S": "QUESTION#550e8400-e29b-41d4-a716-446655440022"},
+          "id": {"S": "550e8400-e29b-41d4-a716-446655440022"},
+          "text": {"S": "¿Cómo podrías sorprenderme esta semana de forma que sé que realmente me conoces?"},
+          "category": {"S": "Sorpresas"},
+          "version": {"N": "1"},
+          "createdAt": {"S": "2026-12-01T10:00:00Z"},
+          "updatedAt": {"S": "2026-12-01T10:00:00Z"},
+          "createdBy": {"S": "admin"},
+          "updatedBy": {"S": "admin"}
+        }
+      }
+    },
+    {
+      "PutRequest": {
+        "Item": {
+          "PK": {"S": "CATALOG"},
+          "SK": {"S": "QUESTION#550e8400-e29b-41d4-a716-446655440023"},
+          "id": {"S": "550e8400-e29b-41d4-a716-446655440023"},
+          "text": {"S": "¿Cuál es el sacrificio que has hecho por mí que más he apreciado?"},
+          "category": {"S": "Sacrificio"},
+          "version": {"N": "1"},
+          "createdAt": {"S": "2026-12-01T10:00:00Z"},
+          "updatedAt": {"S": "2026-12-01T10:00:00Z"},
+          "createdBy": {"S": "admin"},
+          "updatedBy": {"S": "admin"}
+        }
+      }
+    },
+    {
+      "PutRequest": {
+        "Item": {
+          "PK": {"S": "CATALOG"},
+          "SK": {"S": "QUESTION#550e8400-e29b-41d4-a716-446655440024"},
+          "id": {"S": "550e8400-e29b-41d4-a716-446655440024"},
+          "text": {"S": "¿Qué cosa te hace sentir más seguro/a en nuestra relación?"},
+          "category": {"S": "Seguridad"},
+          "version": {"N": "1"},
+          "createdAt": {"S": "2026-12-01T10:00:00Z"},
+          "updatedAt": {"S": "2026-12-01T10:00:00Z"},
+          "createdBy": {"S": "admin"},
+          "updatedBy": {"S": "admin"}
+        }
+      }
+    },
+    {
+      "PutRequest": {
+        "Item": {
+          "PK": {"S": "CATALOG"},
+          "SK": {"S": "QUESTION#550e8400-e29b-41d4-a716-446655440025"},
+          "id": {"S": "550e8400-e29b-41d4-a716-446655440025"},
+          "text": {"S": "¿Cuál es la próxima fase de nuestra relación de la que estás más emocionado/a?"},
+          "category": {"S": "Futuro"},
+          "version": {"N": "1"},
+          "createdAt": {"S": "2026-12-01T10:00:00Z"},
+          "updatedAt": {"S": "2026-12-01T10:00:00Z"},
+          "createdBy": {"S": "admin"},
+          "updatedBy": {"S": "admin"}
+        }
+      }
+    }
+  ]
+}

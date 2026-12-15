@@ -1,0 +1,149 @@
+╔════════════════════════════════════════════════════════════════════════════╗
+║                                                                            ║
+║          🎯 BODY PARA SUBIR 50 WEEKLY QUESTIONS - RESUMEN RÁPIDO          ║
+║                                                                            ║
+╚════════════════════════════════════════════════════════════════════════════╝
+
+📌 ENDPOINT
+─────────────────────────────────────────────────────────────────────────────
+POST https://{CitasApi}.execute-api.{region}.amazonaws.com/weekly-questions/catalog
+
+Reemplaza: {CitasApi} → tu API ID, {region} → tu región (us-east-1, etc)
+
+═════════════════════════════════════════════════════════════════════════════
+
+📦 3 ARCHIVOS LISTOS
+
+1. BODY_UPLOAD_SERIAS.json (25 preguntas serias)
+   └─ Copiar/pegar en Postman, cURL o Python
+
+2. BODY_UPLOAD_DIVERTIDAS.json (25 preguntas divertidas)
+   └─ Copiar/pegar en Postman, cURL o Python
+
+3. upload_weekly_questions.py (Script automático)
+   └─ Sube TODO automáticamente ⭐ RECOMENDADO
+
+═════════════════════════════════════════════════════════════════════════════
+
+🚀 MÁS RÁPIDO: PYTHON (3 pasos)
+─────────────────────────────────────────────────────────────────────────────
+
+1. Abre: upload_weekly_questions.py
+
+2. Edita línea 17-18:
+   API_ENDPOINT = "https://{CitasApi}.execute-api.{region}.amazonaws.com/..."
+   
+   Reemplaza con tu endpoint real
+
+3. Ejecuta:
+   python upload_weekly_questions.py
+   
+   ✅ Resultado: 50 preguntas subidas automáticamente
+
+═════════════════════════════════════════════════════════════════════════════
+
+📋 BODY PARA 1 PREGUNTA (Ejemplo)
+─────────────────────────────────────────────────────────────────────────────
+
+{
+  "id": "550e8400-e29b-41d4-a716-446655440001",
+  "text": "¿Cuál es el momento más feliz que hemos compartido juntos hasta ahora?",
+  "category": "Momentos Especiales",
+  "version": 1,
+  "createdAt": "2026-12-01T10:00:00Z",
+  "updatedAt": "2026-12-01T10:00:00Z",
+  "createdBy": "admin",
+  "updatedBy": "admin"
+}
+
+═════════════════════════════════════════════════════════════════════════════
+
+🧪 TESTEAR EN POSTMAN (1 pregunta)
+─────────────────────────────────────────────────────────────────────────────
+
+1. POST → https://{CitasApi}.execute-api.{region}...
+2. Headers → Content-Type: application/json
+3. Body → raw → JSON → (pega el body de arriba)
+4. Send ✓ Respuesta: 200/201
+
+═════════════════════════════════════════════════════════════════════════════
+
+🔧 SI USA cURL (1 pregunta)
+─────────────────────────────────────────────────────────────────────────────
+
+curl -X POST https://{CitasApi}.execute-api.{region}... \
+  -H "Content-Type: application/json" \
+  -d '{
+    "id": "550e8400-e29b-41d4-a716-446655440001",
+    "text": "¿Cuál es el momento más feliz que hemos compartido juntos hasta ahora?",
+    "category": "Momentos Especiales",
+    "version": 1,
+    "createdAt": "2026-12-01T10:00:00Z",
+    "updatedAt": "2026-12-01T10:00:00Z",
+    "createdBy": "admin",
+    "updatedBy": "admin"
+  }'
+
+═════════════════════════════════════════════════════════════════════════════
+
+📊 LO QUE RECIBES
+─────────────────────────────────────────────────────────────────────────────
+
+✅ 25 Preguntas Serias
+   • Conexión emocional
+   • Comunicación
+   • Futuro compartido
+   
+✅ 25 Preguntas Divertidas
+   • Absurdo y diversión
+   • Bromas y risas
+   • Fantasía y aventura
+
+✅ 50 Preguntas Totales
+   • Variedad infinita
+   • 50+ semanas sin repetir
+
+═════════════════════════════════════════════════════════════════════════════
+
+🎯 OPCIÓN RECOMENDADA
+─────────────────────────────────────────────────────────────────────────────
+
+USAR: upload_weekly_questions.py
+
+VENTAJAS:
+  ✓ Automático (50 preguntas)
+  ✓ Maneja errores
+  ✓ Muestra progreso
+  ✓ No requiere copiar/pegar
+
+TIEMPO: ~1-2 minutos
+
+═════════════════════════════════════════════════════════════════════════════
+
+📍 UBICACIÓN DE ARCHIVOS
+─────────────────────────────────────────────────────────────────────────────
+
+C:\Users\XMK4583\Documents\Alan\APIDates\
+
+├── BODY_UPLOAD_SERIAS.json
+├── BODY_UPLOAD_DIVERTIDAS.json
+├── upload_weekly_questions.py
+├── API_BODY_UPLOAD.md
+└── API_UPLOAD_GUIDE.txt
+
+═════════════════════════════════════════════════════════════════════════════
+
+🏃 COMIENZA EN 60 SEGUNDOS
+─────────────────────────────────────────────────────────────────────────────
+
+1. Edita upload_weekly_questions.py línea 17-18 ✏️ (20 segundos)
+
+2. Reemplaza tu endpoint real (20 segundos)
+
+3. python upload_weekly_questions.py 🚀 (20 segundos)
+
+4. ¡Listo! 50 preguntas subidas ✅
+
+═════════════════════════════════════════════════════════════════════════════
+
+¿DUDAS? VER: API_BODY_UPLOAD.md (guía completa) 📖

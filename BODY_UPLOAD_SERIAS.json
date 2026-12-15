@@ -1,0 +1,252 @@
+[
+  {
+    "id": "550e8400-e29b-41d4-a716-446655440001",
+    "text": "¿Cuál es el momento más feliz que hemos compartido juntos hasta ahora?",
+    "category": "Momentos Especiales",
+    "version": 1,
+    "createdAt": "2026-12-01T10:00:00Z",
+    "updatedAt": "2026-12-01T10:00:00Z",
+    "createdBy": "admin",
+    "updatedBy": "admin"
+  },
+  {
+    "id": "550e8400-e29b-41d4-a716-446655440002",
+    "text": "¿Qué cosa pequeña que hago te hace sentir amado/a?",
+    "category": "Amor y Afecto",
+    "version": 1,
+    "createdAt": "2026-12-01T10:00:00Z",
+    "updatedAt": "2026-12-01T10:00:00Z",
+    "createdBy": "admin",
+    "updatedBy": "admin"
+  },
+  {
+    "id": "550e8400-e29b-41d4-a716-446655440003",
+    "text": "¿En qué aspecto crees que hemos crecido como pareja?",
+    "category": "Relación",
+    "version": 1,
+    "createdAt": "2026-12-01T10:00:00Z",
+    "updatedAt": "2026-12-01T10:00:00Z",
+    "createdBy": "admin",
+    "updatedBy": "admin"
+  },
+  {
+    "id": "550e8400-e29b-41d4-a716-446655440004",
+    "text": "¿Cuál fue el primer detalle que notaste de mí que te gustó?",
+    "category": "Principios",
+    "version": 1,
+    "createdAt": "2026-12-01T10:00:00Z",
+    "updatedAt": "2026-12-01T10:00:00Z",
+    "createdBy": "admin",
+    "updatedBy": "admin"
+  },
+  {
+    "id": "550e8400-e29b-41d4-a716-446655440005",
+    "text": "¿Qué sueño o meta compartida te emociona más lograr conmigo?",
+    "category": "Futuro",
+    "version": 1,
+    "createdAt": "2026-12-01T10:00:00Z",
+    "updatedAt": "2026-12-01T10:00:00Z",
+    "createdBy": "admin",
+    "updatedBy": "admin"
+  },
+  {
+    "id": "550e8400-e29b-41d4-a716-446655440006",
+    "text": "¿Cuál es tu lenguaje del amor favorito que yo exprese?",
+    "category": "Comunicación",
+    "version": 1,
+    "createdAt": "2026-12-01T10:00:00Z",
+    "updatedAt": "2026-12-01T10:00:00Z",
+    "createdBy": "admin",
+    "updatedBy": "admin"
+  },
+  {
+    "id": "550e8400-e29b-41d4-a716-446655440007",
+    "text": "¿Qué rasgo mío admiras más en este momento?",
+    "category": "Admiración",
+    "version": 1,
+    "createdAt": "2026-12-01T10:00:00Z",
+    "updatedAt": "2026-12-01T10:00:00Z",
+    "createdBy": "admin",
+    "updatedBy": "admin"
+  },
+  {
+    "id": "550e8400-e29b-41d4-a716-446655440008",
+    "text": "¿Cuándo fue la última vez que realmente me viste y entendiste?",
+    "category": "Conexión Emocional",
+    "version": 1,
+    "createdAt": "2026-12-01T10:00:00Z",
+    "updatedAt": "2026-12-01T10:00:00Z",
+    "createdBy": "admin",
+    "updatedBy": "admin"
+  },
+  {
+    "id": "550e8400-e29b-41d4-a716-446655440009",
+    "text": "¿Hay algo que necesites de mí que no te he dicho que anhelas?",
+    "category": "Necesidades",
+    "version": 1,
+    "createdAt": "2026-12-01T10:00:00Z",
+    "updatedAt": "2026-12-01T10:00:00Z",
+    "createdBy": "admin",
+    "updatedBy": "admin"
+  },
+  {
+    "id": "550e8400-e29b-41d4-a716-446655440010",
+    "text": "¿Cómo puedo ser mejor pareja para ti cada día?",
+    "category": "Crecimiento",
+    "version": 1,
+    "createdAt": "2026-12-01T10:00:00Z",
+    "updatedAt": "2026-12-01T10:00:00Z",
+    "createdBy": "admin",
+    "updatedBy": "admin"
+  },
+  {
+    "id": "550e8400-e29b-41d4-a716-446655440011",
+    "text": "¿Cuál es nuestro recuerdo más importante que queramos preservar?",
+    "category": "Momentos Especiales",
+    "version": 1,
+    "createdAt": "2026-12-01T10:00:00Z",
+    "updatedAt": "2026-12-01T10:00:00Z",
+    "createdBy": "admin",
+    "updatedBy": "admin"
+  },
+  {
+    "id": "550e8400-e29b-41d4-a716-446655440012",
+    "text": "¿Qué hábito mío te inspira a ser mejor persona?",
+    "category": "Inspiración",
+    "version": 1,
+    "createdAt": "2026-12-01T10:00:00Z",
+    "updatedAt": "2026-12-01T10:00:00Z",
+    "createdBy": "admin",
+    "updatedBy": "admin"
+  },
+  {
+    "id": "550e8400-e29b-41d4-a716-446655440013",
+    "text": "¿Cuál es el desafío más importante que hemos superado juntos?",
+    "category": "Desafíos",
+    "version": 1,
+    "createdAt": "2026-12-01T10:00:00Z",
+    "updatedAt": "2026-12-01T10:00:00Z",
+    "createdBy": "admin",
+    "updatedBy": "admin"
+  },
+  {
+    "id": "550e8400-e29b-41d4-a716-446655440014",
+    "text": "¿Qué significa 'para siempre' para nosotros?",
+    "category": "Futuro",
+    "version": 1,
+    "createdAt": "2026-12-01T10:00:00Z",
+    "updatedAt": "2026-12-01T10:00:00Z",
+    "createdBy": "admin",
+    "updatedBy": "admin"
+  },
+  {
+    "id": "550e8400-e29b-41d4-a716-446655440015",
+    "text": "¿Cuál es el mejor consejo que me has dado y cómo me cambió?",
+    "category": "Sabiduría",
+    "version": 1,
+    "createdAt": "2026-12-01T10:00:00Z",
+    "updatedAt": "2026-12-01T10:00:00Z",
+    "createdBy": "admin",
+    "updatedBy": "admin"
+  },
+  {
+    "id": "550e8400-e29b-41d4-a716-446655440016",
+    "text": "¿Qué promesa que me hiciste sigue siendo tan importante hoy?",
+    "category": "Compromiso",
+    "version": 1,
+    "createdAt": "2026-12-01T10:00:00Z",
+    "updatedAt": "2026-12-01T10:00:00Z",
+    "createdBy": "admin",
+    "updatedBy": "admin"
+  },
+  {
+    "id": "550e8400-e29b-41d4-a716-446655440017",
+    "text": "¿Cuándo te das cuenta de que realmente te amo?",
+    "category": "Amor y Afecto",
+    "version": 1,
+    "createdAt": "2026-12-01T10:00:00Z",
+    "updatedAt": "2026-12-01T10:00:00Z",
+    "createdBy": "admin",
+    "updatedBy": "admin"
+  },
+  {
+    "id": "550e8400-e29b-41d4-a716-446655440018",
+    "text": "¿Hay algún miedo que solo te atreverías a compartir conmigo?",
+    "category": "Vulnerabilidad",
+    "version": 1,
+    "createdAt": "2026-12-01T10:00:00Z",
+    "updatedAt": "2026-12-01T10:00:00Z",
+    "createdBy": "admin",
+    "updatedBy": "admin"
+  },
+  {
+    "id": "550e8400-e29b-41d4-a716-446655440019",
+    "text": "¿Cuál es el regalo más valioso que nos hemos dado?",
+    "category": "Regalos",
+    "version": 1,
+    "createdAt": "2026-12-01T10:00:00Z",
+    "updatedAt": "2026-12-01T10:00:00Z",
+    "createdBy": "admin",
+    "updatedBy": "admin"
+  },
+  {
+    "id": "550e8400-e29b-41d4-a716-446655440020",
+    "text": "¿Qué aventura o experiencia te gustaría vivir conmigo?",
+    "category": "Aventura",
+    "version": 1,
+    "createdAt": "2026-12-01T10:00:00Z",
+    "updatedAt": "2026-12-01T10:00:00Z",
+    "createdBy": "admin",
+    "updatedBy": "admin"
+  },
+  {
+    "id": "550e8400-e29b-41d4-a716-446655440021",
+    "text": "¿Cómo ha evolucionado nuestro amor desde que nos conocimos?",
+    "category": "Evolución",
+    "version": 1,
+    "createdAt": "2026-12-01T10:00:00Z",
+    "updatedAt": "2026-12-01T10:00:00Z",
+    "createdBy": "admin",
+    "updatedBy": "admin"
+  },
+  {
+    "id": "550e8400-e29b-41d4-a716-446655440022",
+    "text": "¿Qué acción mía te hace sentir más seguro/a en nuestra relación?",
+    "category": "Seguridad",
+    "version": 1,
+    "createdAt": "2026-12-01T10:00:00Z",
+    "updatedAt": "2026-12-01T10:00:00Z",
+    "createdBy": "admin",
+    "updatedBy": "admin"
+  },
+  {
+    "id": "550e8400-e29b-41d4-a716-446655440023",
+    "text": "¿Cuál es nuestro valor compartido más importante?",
+    "category": "Valores",
+    "version": 1,
+    "createdAt": "2026-12-01T10:00:00Z",
+    "updatedAt": "2026-12-01T10:00:00Z",
+    "createdBy": "admin",
+    "updatedBy": "admin"
+  },
+  {
+    "id": "550e8400-e29b-41d4-a716-446655440024",
+    "text": "¿Qué sueño personal me apoyas incondicionalmente?",
+    "category": "Apoyo",
+    "version": 1,
+    "createdAt": "2026-12-01T10:00:00Z",
+    "updatedAt": "2026-12-01T10:00:00Z",
+    "createdBy": "admin",
+    "updatedBy": "admin"
+  },
+  {
+    "id": "550e8400-e29b-41d4-a716-446655440025",
+    "text": "¿Cómo queremos que nuestra historia continúe escrita?",
+    "category": "Futuro",
+    "version": 1,
+    "createdAt": "2026-12-01T10:00:00Z",
+    "updatedAt": "2026-12-01T10:00:00Z",
+    "createdBy": "admin",
+    "updatedBy": "admin"
+  }
+]

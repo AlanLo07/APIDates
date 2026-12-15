@@ -1,0 +1,300 @@
+╔════════════════════════════════════════════════════════════════════════════╗
+║                                                                            ║
+║              📤 BODY PARA SUBIR WEEKLY QUESTIONS A LA API                  ║
+║                                                                            ║
+╚════════════════════════════════════════════════════════════════════════════╝
+
+🎯 ENDPOINT
+═══════════════════════════════════════════════════════════════════════════════
+
+POST https://{CitasApi}.execute-api.{region}.amazonaws.com/weekly-questions/catalog
+
+Reemplaza:
+  - {CitasApi} → Tu ID de API (ej: abcde123)
+  - {region} → Tu región AWS (ej: us-east-1)
+
+═══════════════════════════════════════════════════════════════════════════════
+
+📦 ARCHIVOS ENTREGADOS
+═══════════════════════════════════════════════════════════════════════════════
+
+1️⃣  BODY_UPLOAD_SERIAS.json
+    └─ 25 preguntas serias en formato JSON array
+    └─ Listo para usar en Postman, cURL, Python
+    └─ Ubicación: C:\Users\XMK4583\Documents\Alan\APIDates\
+
+2️⃣  BODY_UPLOAD_DIVERTIDAS.json
+    └─ 25 preguntas divertidas en formato JSON array
+    └─ Listo para usar en Postman, cURL, Python
+    └─ Ubicación: C:\Users\XMK4583\Documents\Alan\APIDates\
+
+3️⃣  upload_weekly_questions.py
+    └─ Script Python automático para subirlas todas
+    └─ Maneja errores y retry
+    └─ Ubicación: C:\Users\XMK4583\Documents\Alan\APIDates\
+
+═══════════════════════════════════════════════════════════════════════════════
+
+🚀 OPCIÓN 1: POSTMAN (MÁS FÁCIL)
+═══════════════════════════════════════════════════════════════════════════════
+
+1. Abre Postman
+
+2. Click en "+" para nueva pestaña
+
+3. Selecciona "POST"
+
+4. URL:
+   https://{CitasApi}.execute-api.{region}.amazonaws.com/weekly-questions/catalog
+
+5. Headers:
+   Content-Type: application/json
+
+6. Body → raw → JSON
+
+7. Copia UNA pregunta de BODY_UPLOAD_SERIAS.json o BODY_UPLOAD_DIVERTIDAS.json
+   
+   Ejemplo:
+   {
+     "id": "550e8400-e29b-41d4-a716-446655440001",
+     "text": "¿Cuál es el momento más feliz que hemos compartido juntos hasta ahora?",
+     "category": "Momentos Especiales",
+     "version": 1,
+     "createdAt": "2026-12-01T10:00:00Z",
+     "updatedAt": "2026-12-01T10:00:00Z",
+     "createdBy": "admin",
+     "updatedBy": "admin"
+   }
+
+8. Click "Send"
+
+9. Espera respuesta ✅
+
+═══════════════════════════════════════════════════════════════════════════════
+
+🚀 OPCIÓN 2: cURL (TERMINAL)
+═══════════════════════════════════════════════════════════════════════════════
+
+Para UNA pregunta seria:
+─────────────────────────────────────────────────────────────────────────────
+
+curl -X POST \
+  https://{CitasApi}.execute-api.{region}.amazonaws.com/weekly-questions/catalog \
+  -H "Content-Type: application/json" \
+  -d '{
+    "id": "550e8400-e29b-41d4-a716-446655440001",
+    "text": "¿Cuál es el momento más feliz que hemos compartido juntos hasta ahora?",
+    "category": "Momentos Especiales",
+    "version": 1,
+    "createdAt": "2026-12-01T10:00:00Z",
+    "updatedAt": "2026-12-01T10:00:00Z",
+    "createdBy": "admin",
+    "updatedBy": "admin"
+  }'
+
+Para UNA pregunta divertida:
+─────────────────────────────────────────────────────────────────────────────
+
+curl -X POST \
+  https://{CitasApi}.execute-api.{region}.amazonaws.com/weekly-questions/catalog \
+  -H "Content-Type: application/json" \
+  -d '{
+    "id": "666e8400-e29b-41d4-a716-446655550001",
+    "text": "Si tuvieras que elegir entre yo y una pizza gigante, ¿cuántas rodajas debería tener para ganarte?",
+    "category": "Absurdo y Diversión",
+    "version": 1,
+    "createdAt": "2026-12-07T13:00:00Z",
+    "updatedAt": "2026-12-07T13:00:00Z",
+    "createdBy": "admin",
+    "updatedBy": "admin"
+  }'
+
+═══════════════════════════════════════════════════════════════════════════════
+
+🚀 OPCIÓN 3: PYTHON (AUTOMÁTICO - RECOMENDADO)
+═══════════════════════════════════════════════════════════════════════════════
+
+1. Edita el archivo: upload_weekly_questions.py
+
+2. Reemplaza estos valores:
+   
+   API_ENDPOINT = "https://{CitasApi}.execute-api.{region}.amazonaws.com/weekly-questions/catalog"
+   
+   Con tu endpoint real:
+   
+   API_ENDPOINT = "https://abcde123.execute-api.us-east-1.amazonaws.com/weekly-questions/catalog"
+
+3. Si necesita autenticación Cognito, descomenta:
+   
+   "Authorization": "Bearer {YOUR_TOKEN}"
+
+4. Ejecuta en terminal:
+   
+   python upload_weekly_questions.py
+
+5. Verás el progreso en tiempo real:
+   
+   ✅ [01/25] 550e8400... | ¿Cuál es el momento más feliz...
+   ✅ [02/25] 550e8400... | ¿Qué cosa pequeña que hago...
+   ...
+
+═══════════════════════════════════════════════════════════════════════════════
+
+📋 ESTRUCTURA DEL BODY (IMPORTANTE)
+═══════════════════════════════════════════════════════════════════════════════
+
+{
+  "id": "550e8400-e29b-41d4-a716-446655440001",    ← UUID único
+  "text": "La pregunta",                              ← Max 1000 caracteres
+  "category": "Categoría",                           ← Max 60 caracteres
+  "version": 1,                                      ← Número entero
+  "createdAt": "2026-12-01T10:00:00Z",              ← ISO 8601 (UTC)
+  "updatedAt": "2026-12-01T10:00:00Z",              ← ISO 8601 (UTC)
+  "createdBy": "admin",                              ← String
+  "updatedBy": "admin"                               ← String
+}
+
+Notas:
+  • id: Debe ser UUID v4 válido
+  • text: Pregunta completa con signos de puntuación
+  • category: Nombre de la categoría (auto-detectado)
+  • version: Siempre 1 para nuevas preguntas
+  • Timestamps: Formato ISO 8601 con Z (UTC)
+  • createdBy/updatedBy: Identificador del creador
+
+═══════════════════════════════════════════════════════════════════════════════
+
+🎪 PREGUNTAS SERIAS (25 TOTAL)
+═══════════════════════════════════════════════════════════════════════════════
+
+1.  ¿Cuál es el momento más feliz que hemos compartido juntos hasta ahora?
+2.  ¿Qué cosa pequeña que hago te hace sentir amado/a?
+3.  ¿En qué aspecto crees que hemos crecido como pareja?
+4.  ¿Cuál fue el primer detalle que notaste de mí que te gustó?
+5.  ¿Qué sueño o meta compartida te emociona más lograr conmigo?
+6.  ¿Cuál es tu lenguaje del amor favorito que yo exprese?
+7.  ¿Qué rasgo mío admiras más en este momento?
+8.  ¿Cuándo fue la última vez que realmente me viste y entendiste?
+9.  ¿Hay algo que necesites de mí que no te he dicho que anhelas?
+10. ¿Cómo puedo ser mejor pareja para ti cada día?
+... (continúan las 15 restantes)
+
+═══════════════════════════════════════════════════════════════════════════════
+
+🎪 PREGUNTAS DIVERTIDAS (25 TOTAL)
+═══════════════════════════════════════════════════════════════════════════════
+
+1.  Si tuvieras que elegir entre yo y una pizza gigante...
+2.  ¿Cuál es tu superpoder secreto que solo yo conozco?
+3.  ¿Qué animal más raro me parecería físicamente?
+4.  ¿Qué habilidad completamente inútil me enseñarías?
+5.  Si pudieras teletransportarte a cualquier lugar...
+6.  ¿Qué cola elegiría si de repente pudiera tener una?
+7.  Si fuéramos personajes de un videojuego, ¿cuál sería tu rol?
+8.  ¿Qué comida serías y de qué forma extraña me comerías?
+9.  ¿Qué sabor tengo: dulce, salado, amargo, picante?
+10. ¿Cuál es la probabilidad real de que conquistemos el mundo?
+... (continúan las 15 restantes)
+
+═══════════════════════════════════════════════════════════════════════════════
+
+✅ VALIDACIÓN ANTES DE SUBIR
+═══════════════════════════════════════════════════════════════════════════════
+
+Verifica que:
+  ✓ El endpoint está correcto (URL completa con {region})
+  ✓ Los UUIDs son válidos (formato v4)
+  ✓ Los timestamps están en ISO 8601
+  ✓ No hay caracteres especiales sin escape en las preguntas
+  ✓ Las categorías son válidas
+  ✓ La versión es 1 (entero positivo)
+
+═══════════════════════════════════════════════════════════════════════════════
+
+📊 ESTADÍSTICAS DE CARGA
+═══════════════════════════════════════════════════════════════════════════════
+
+Archivo                        Preguntas    Tamaño
+─────────────────────────────────────────────────
+BODY_UPLOAD_SERIAS.json             25      ~8 KB
+BODY_UPLOAD_DIVERTIDAS.json         25      ~8.7 KB
+─────────────────────────────────────────────────
+TOTAL                               50      ~16.7 KB
+
+Tiempo estimado (Python):
+  • Sin errores: ~1-2 minutos
+  • Con reintentos: ~3-5 minutos
+
+═══════════════════════════════════════════════════════════════════════════════
+
+🔐 HEADERS REQUERIDOS
+═══════════════════════════════════════════════════════════════════════════════
+
+Content-Type: application/json
+
+Opcionales (si requiere autenticación):
+  Authorization: Bearer {YOUR_JWT_TOKEN}
+  X-API-Key: {YOUR_API_KEY}
+
+═══════════════════════════════════════════════════════════════════════════════
+
+🎯 PRÓXIMOS PASOS
+═══════════════════════════════════════════════════════════════════════════════
+
+1. ELEGIR MÉTODO:
+   [ ] Postman     → Interfaz gráfica, manual
+   [ ] cURL        → Terminal, una pregunta
+   [ ] Python      → Automático, todas (RECOMENDADO)
+
+2. CONFIGURAR:
+   [ ] Reemplazar {CitasApi} y {region}
+   [ ] Preparar token si lo requiere
+   [ ] Validar archivos JSON
+
+3. EJECUTAR:
+   [ ] Enviar preguntas
+   [ ] Verificar respuesta 200/201
+   [ ] Revisar en DynamoDB
+
+4. VALIDAR:
+   [ ] Buscar preguntas por ID
+   [ ] Verificar catálogo completo
+   [ ] Testear con usuario
+
+═══════════════════════════════════════════════════════════════════════════════
+
+💡 TIPS
+═══════════════════════════════════════════════════════════════════════════════
+
+• Usa Python para subir todas (25 + 25) automáticamente
+• Postman es perfecto para testing individual
+• Si hay errores, verifica el endpoint y los UUIDs
+• Guardá el token de autenticación si lo necesitas
+• Los timestamps deben estar en UTC (Z)
+• Las categorías se auto-detectan (no necesita crear previamente)
+
+═══════════════════════════════════════════════════════════════════════════════
+
+🚀 COMIENZA YA
+═══════════════════════════════════════════════════════════════════════════════
+
+OPCIÓN MÁS RÁPIDA (Recomendada):
+  $ python upload_weekly_questions.py
+
+(Asegúrate de editar el endpoint en upload_weekly_questions.py)
+
+═══════════════════════════════════════════════════════════════════════════════
+
+¿NECESITAS AYUDA?
+═══════════════════════════════════════════════════════════════════════════════
+
+• Error de conexión → Verifica el endpoint y tu conexión a internet
+• Error 400 → Revisa que el JSON sea válido
+• Error 401/403 → Falta autenticación, agrega Authorization header
+• Error 500 → Problema en el servidor, intenta después
+
+═══════════════════════════════════════════════════════════════════════════════
+
+                           ¡LISTO PARA SUBIR! 🚀
+
+═══════════════════════════════════════════════════════════════════════════════
