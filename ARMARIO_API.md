@@ -188,26 +188,39 @@ reintentable. Borra solo sus tres claves derivadas del id y pareja,
 sin aceptar claves del cliente. Sigue el cursor del scan entre invocaciones
 con un registro de mantenimiento, y conserva sesiones DELETED.
 Lifecycle elimina originales temporales tras dos dias (no finales).
+La reclamacion espera al menos diez minutos antes de borrar, mas que los
+29 segundos maximos de una confirmacion en curso. Si la limpieza falla,
+la invocacion programada falla explicitamente con un mensaje sanitizado;
+EventBridge puede reintentar y la siguiente ejecucion horaria retoma el estado.
 
 URLs publicas finales usan Cache-Control: no-store, pero terceros pueden
 guardar copias; eliminarlas de S3 no revoca copias externas.
 
 ## Infraestructura y operacion (sin despliegue)
 
-Ver `lambdas/wardrobe-template.yaml`: stack SAM separado para no cambiar
-recursos existentes ni el CORS global con wildcard. Usa el mismo pool,
-cliente Cognito y capa common mediante parametros. La app necesita el
+Ver `lambdas/template.yaml`: los recursos del armario se integran en la
+plantilla SAM general y se gestionan en el mismo stack. Referencian
+directamente CognitoUserPool y CognitoUserPoolClient; las Lambdas heredan
+runtime Python 3.13, timeout de 29 segundos y CommonLayer de Globals,
+sin duplicar la capa. WardrobeApi sigue separada de CitasApi para conservar
+su CORS restringido sin alterar el CORS de las funcionalidades existentes.
+La app necesita el
 base URL de esta API para /armario; no se introduce un servicio distinto,
 framework ni motor de datos. DynamoDB actual es adecuado; tabla PK/SK
 propia mantiene separado el dominio y sus sesiones, sin mezclar Finanzas.
 
-Parametros: CognitoUserPoolId, CognitoUserPoolClientId, CommonLayerArn,
-AllowedOrigins (lista explicita, sin wildcard).
+Parametro nuevo: WardrobeAllowedOrigins (lista explicita, sin wildcard;
+por defecto http://localhost:5173, configurar los dominios reales en
+produccion). No se requieren parametros adicionales de Cognito ni de capa.
+Outputs: WardrobeApiUrl, WardrobeTableName y WardrobeBucketName.
 Variables: WARDROBE_TABLE_NAME, WARDROBE_BUCKET_NAME,
 COGNITO_USER_POOL_ID, WARDROBE_ALLOWED_ORIGINS.
 IAM: GetItem/Query/Scan y escrituras transaccionales sobre la tabla del
 dominio; ListUsers solo en el pool; GetObject/PutObject/DeleteObject solo
-en wardrobes/* del bucket. Politica publica solo para images/* finales,
+en wardrobes/* del bucket. La Lambda API tiene ListBucket solamente en
+este bucket exclusivo: permite distinguir HEAD de objeto inexistente (404)
+de falta de permisos (403); la API no ofrece listados S3.
+Politica publica solo para images/* finales,
 nunca staging. ACLs bloqueadas; politica publica habilitada por decision
 del usuario. Cuenta/organizacion con BlockPublicPolicy puede impedirla:
 no desactivar protecciones existentes automaticamente.
@@ -222,3 +235,27 @@ No incluye IA, recomendaciones, sorteo backend, favoritos ni historial.
 Pendiente validar despliegue real, IAM, CORS web, politicas de cuenta,
 limpieza programada y binarios Pillow en Lambda. Las pruebas locales
 usan mocks y no demuestran integracion con AWS real.
+
+## Estado de validacion de esta entrega
+
+Se prepararon 18 pruebas enfocadas en `tests/test_wardrobe_handler.py`.
+**No se ejecutaron**: el usuario rechazo ejecucion de pruebas y validaciones
+locales. No se instalaron dependencias, no se valido SAM mediante CLI,
+no se hizo build ni se contacto AWS. Pylance no encontro errores de
+sintaxis en la comprobacion inicial de los archivos Python, antes de los
+ultimos ajustes; esto no demuestra comportamiento ni compatibilidad de AWS.
+
+Cuando se autorice, usar el entorno virtual del proyecto con boto3 y
+Pillow instalado desde los requisitos de la Lambda y ejecutar desde la raiz:
+
+```powershell
+.\.venv\Scripts\python.exe -m unittest discover -s tests -p test_wardrobe_handler.py
+.\.venv\Scripts\python.exe -m unittest discover -s tests -p test_surprise_gifts_handler.py
+.\.venv\Scripts\python.exe -m unittest discover -s tests -p test_weekly_questions_handler.py
+sam validate --lint --template-file lambdas\template.yaml
+sam build --use-container --template-file lambdas\template.yaml
+```
+
+Estos comandos son instrucciones pendientes, no resultados obtenidos.
+El build con contenedor prepara los binarios Linux de Pillow para Lambda.
+Ninguno de estos pasos autoriza un despliegue.

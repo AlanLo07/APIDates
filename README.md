@@ -29,6 +29,14 @@ API REST completamente serverless en AWS para gestionar planes, citas, finanzas,
 
 ## 🎯 CRUDs Disponibles
 
+### Nuestro armario
+Catalogo de prendas compartido por la pareja unica verificada en Cognito.
+- CRUD `/armario/prendas`, filtros, paginacion, idempotencia y control de version.
+- Subidas directas S3 con confirmacion, validacion real, EXIF eliminado y miniaturas.
+- Imagenes finales **publicas**, por decision explicita; no garantiza lectura privada.
+- [Contrato Flutter y operacion](ARMARIO_API.md).
+- [Infraestructura SAM integrada en la plantilla general, sin desplegar](lambdas/template.yaml).
+
 ### 1️⃣ **Challenges** — Retos/Desafíos
 Gestiona retos/desafíos para parejas con niveles de intensidad.
 - **Tabla:** `ChallengesTable`

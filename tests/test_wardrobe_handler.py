@@ -224,6 +224,10 @@ class WardrobeTests(unittest.TestCase):
                     if item.get("id") == identifier and item["SK"].startswith("UPLOAD#"))
 
     def cleanup(self, expected=200):
+        if expected != 200:
+            with self.assertRaisesRegex(RuntimeError, "no confirmada"):
+                self.handler.lambda_handler({"source": "aws.events"}, None)
+            return
         response = self.handler.lambda_handler({"source": "aws.events"}, None)
         self.assertEqual(response["statusCode"], expected, response)
 
@@ -460,6 +464,37 @@ class WardrobeTests(unittest.TestCase):
         self.cleanup()
         self.assertEqual(self.session(pending["id"])["state"], "DELETED")
         self.assertIn(garment["imageObjectKey"], self.s3.objects)
+
+    def test_cleanup_racing_confirmation_does_not_leave_late_objects(self):
+        session = self.upload(confirm=False)
+        record = self.session(session["id"])
+
+        def cleanup_while_confirming():
+            self.now += 3601
+            self.cleanup()
+            self.assertEqual(self.session(session["id"])["state"], "DELETING")
+
+        self.s3.before_put = cleanup_while_confirming
+        self.request("POST", f"/armario/imagenes/subidas/{session['id']}/confirmar", {}, expected=409)
+        self.assertEqual(self.session(session["id"])["state"], "DELETING")
+        self.now += 601
+        self.cleanup()
+        self.assertTrue(all(key not in self.s3.objects
+                            for key in self.handler._image_keys(record["PK"], session["id"])))
+
+    def test_confirm_rejects_size_mismatch_truncated_and_animated_files(self):
+        session = self.upload(confirm=False)
+        record = self.session(session["id"])
+        self.s3.objects[self.handler._image_keys(record["PK"], session["id"])[0]] += b"x"
+        self.request("POST", f"/armario/imagenes/subidas/{session['id']}/confirmar", {}, expected=400)
+        truncated = self.upload(self.image_bytes()[:50], confirm=False)
+        self.request("POST", f"/armario/imagenes/subidas/{truncated['id']}/confirmar", {}, expected=400)
+        output = io.BytesIO()
+        Image.new("RGB", (20, 20), "blue").save(
+            output, format="PNG", save_all=True,
+            append_images=[Image.new("RGB", (20, 20), "red")], duration=100)
+        animated = self.upload(output.getvalue(), "image/png", confirm=False)
+        self.request("POST", f"/armario/imagenes/subidas/{animated['id']}/confirmar", {}, expected=400)
 
     def test_database_failure_is_not_empty_success_and_logs_do_not_include_private_data(self):
         with patch.object(self.store, "query", side_effect=aws_error("InternalServerError")):

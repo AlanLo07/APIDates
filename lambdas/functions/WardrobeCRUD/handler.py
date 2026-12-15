@@ -154,7 +154,11 @@ def _state_action(session, state, garment_id=None):
         changed["garmentId"] = garment_id
     if state == "RETIRED":
         changed["cleanupAt"] = _now()
-    return _put(changed, "#state = :old", {":old": session["state"]}, {"#state": "state"})
+    condition, values = "#state = :old", {":old": session["state"]}
+    if state == "ATTACHED":
+        condition += " AND cleanupAt > :now"
+        values[":now"] = _now()
+    return _put(changed, condition, values, {"#state": "state"})
 
 
 def _transaction(actions):
@@ -237,9 +241,10 @@ def _upload(pk, data):
 
 def _upload_permission(pk, result):
     session = _require(pk, "UPLOAD", result["id"])
-    if session["state"] != "PENDING" or session["cleanupAt"] <= _now():
+    now = _now()
+    if session["state"] != "PENDING" or session["cleanupAt"] <= now:
         raise WardrobeError("Permiso de subida vencido o ya confirmado", 409)
-    expires = min(URL_SECONDS, int(session["cleanupAt"]) - _now())
+    expires = min(URL_SECONDS, int(session["cleanupAt"]) - now)
     url = s3.generate_presigned_url("put_object", Params={
         "Bucket": BUCKET_NAME, "Key": _image_keys(pk, session["id"])[0],
         "ContentType": session["contentType"], "IfNoneMatch": "*",
@@ -519,8 +524,9 @@ def _cleanup():
 def lambda_handler(event, context):
     started = time.monotonic()
     status = 500
+    scheduled = event.get("source") == "aws.events" and "requestContext" not in event
     try:
-        if event.get("source") == "aws.events" and "requestContext" not in event:
+        if scheduled:
             status, body = _cleanup()
         else:
             status, body = _route(event)
@@ -544,4 +550,6 @@ def lambda_handler(event, context):
         getattr(context, "aws_request_id", None),
         "status": status, "durationMs": round((time.monotonic() - started) * 1000),
     }))
+    if scheduled and status != 200:
+        raise RuntimeError("Limpieza de armario no confirmada") from None
     return response
