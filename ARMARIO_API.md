@@ -202,17 +202,21 @@ Ver `lambdas/template.yaml`: los recursos del armario se integran en la
 plantilla SAM general y se gestionan en el mismo stack. Referencian
 directamente CognitoUserPool y CognitoUserPoolClient; las Lambdas heredan
 runtime Python 3.13, timeout de 29 segundos y CommonLayer de Globals,
-sin duplicar la capa. WardrobeApi sigue separada de CitasApi para conservar
-su CORS restringido sin alterar el CORS de las funcionalidades existentes.
-La app necesita el
-base URL de esta API para /armario; no se introduce un servicio distinto,
+sin duplicar la capa. Todas las rutas `/armario/*` usan `CitasApi`, la
+misma API Gateway HTTP y el mismo autorizador Cognito que el resto de
+servicios. No se crea una API Gateway adicional. La app usa la URL base
+`ApiUrl` existente y agrega `/armario`; el output `WardrobeEndpoint` expone
+esa misma base con el prefijo del dominio. No se introduce un servicio distinto,
 framework ni motor de datos. DynamoDB actual es adecuado; tabla PK/SK
 propia mantiene separado el dominio y sus sesiones, sin mezclar Finanzas.
 
 Parametro nuevo: WardrobeAllowedOrigins (lista explicita, sin wildcard;
-por defecto http://localhost:5173, configurar los dominios reales en
-produccion). No se requieren parametros adicionales de Cognito ni de capa.
-Outputs: WardrobeApiUrl, WardrobeTableName y WardrobeBucketName.
+por defecto http://localhost:5173, configurar los dominios web que suben
+fotos directamente a S3). La API reutiliza el CORS global existente de
+CitasApi (actualmente permite cualquier origen) y agrega If-Match a los
+headers permitidos para control de versiones; no se crea una config CORS
+de API separada. No se requieren parametros adicionales de Cognito ni de
+capa. Outputs: WardrobeEndpoint, WardrobeTableName y WardrobeBucketName.
 Variables: WARDROBE_TABLE_NAME, WARDROBE_BUCKET_NAME,
 COGNITO_USER_POOL_ID, WARDROBE_ALLOWED_ORIGINS.
 IAM: GetItem/Query/Scan y escrituras transaccionales sobre la tabla del
@@ -225,8 +229,9 @@ nunca staging. ACLs bloqueadas; politica publica habilitada por decision
 del usuario. Cuenta/organizacion con BlockPublicPolicy puede impedirla:
 no desactivar protecciones existentes automaticamente.
 
-CORS API: GET/POST/PATCH/DELETE/OPTIONS; Authorization, Content-Type,
-Idempotency-Key, If-Match. CORS S3: PUT/GET/HEAD; Content-Type,
+CORS API: el configurado globalmente por CitasApi (GET/POST/PUT/DELETE/
+PATCH/OPTIONS; Content-Type, X-Api-Key, Authorization, Idempotency-Key,
+If-Match). CORS S3: PUT/GET/HEAD; Content-Type,
 If-None-Match; expone ETag. Preflight API sin JWT; operaciones reales
 siempre con JWT. Logs solo requestId, estado y duracion, sin cuerpos,
 IDs de prendas/usuarios, claves S3, tokens ni URLs.

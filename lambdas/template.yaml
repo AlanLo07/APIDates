@@ -113,22 +113,6 @@ Globals:
 # ─── Recursos ──────────────────────────────────────────────────────────────────
 Resources:
   # ── Nuestro armario ──────────────────────────────────────────────────────
-  WardrobeApi:
-    Type: AWS::Serverless::HttpApi
-    Properties:
-      CorsConfiguration:
-        AllowOrigins: !Ref WardrobeAllowedOrigins
-        AllowMethods: [GET, POST, PATCH, DELETE, OPTIONS]
-        AllowHeaders: [Authorization, Content-Type, Idempotency-Key, If-Match]
-      Auth:
-        Authorizers:
-          CognitoJwtAuthorizer:
-            JwtConfiguration:
-              issuer: !Sub "https://cognito-idp.${AWS::Region}.amazonaws.com/${CognitoUserPool}"
-              audience: [!Ref CognitoUserPoolClient]
-            IdentitySource: "$request.header.Authorization"
-        DefaultAuthorizer: CognitoJwtAuthorizer
-
   WardrobeTable:
     Type: AWS::DynamoDB::Table
     DeletionPolicy: Retain
@@ -240,49 +224,49 @@ Resources:
         ListGarments:
           Type: HttpApi
           Properties:
-            ApiId: !Ref WardrobeApi
+            ApiId: !Ref CitasApi
             Method: GET
             Path: /armario/prendas
         CreateGarment:
           Type: HttpApi
           Properties:
-            ApiId: !Ref WardrobeApi
+            ApiId: !Ref CitasApi
             Method: POST
             Path: /armario/prendas
         GetGarment:
           Type: HttpApi
           Properties:
-            ApiId: !Ref WardrobeApi
+            ApiId: !Ref CitasApi
             Method: GET
             Path: /armario/prendas/{id}
         EditGarment:
           Type: HttpApi
           Properties:
-            ApiId: !Ref WardrobeApi
+            ApiId: !Ref CitasApi
             Method: PATCH
             Path: /armario/prendas/{id}
         DeleteGarment:
           Type: HttpApi
           Properties:
-            ApiId: !Ref WardrobeApi
+            ApiId: !Ref CitasApi
             Method: DELETE
             Path: /armario/prendas/{id}
         UploadImage:
           Type: HttpApi
           Properties:
-            ApiId: !Ref WardrobeApi
+            ApiId: !Ref CitasApi
             Method: POST
             Path: /armario/imagenes/subidas
         ConfirmImage:
           Type: HttpApi
           Properties:
-            ApiId: !Ref WardrobeApi
+            ApiId: !Ref CitasApi
             Method: POST
             Path: /armario/imagenes/subidas/{id}/confirmar
         ReadImage:
           Type: HttpApi
           Properties:
-            ApiId: !Ref WardrobeApi
+            ApiId: !Ref CitasApi
             Method: GET
             Path: /armario/prendas/{id}/imagen
 
@@ -476,6 +460,7 @@ Resources:
           - X-Api-Key
           - Authorization
           - Idempotency-Key
+          - If-Match
       Auth:
         Authorizers:
           CognitoJwtAuthorizer:
@@ -2328,9 +2313,9 @@ Resources:
 
 # ─── Outputs ──────────────────────────────────────────────────────────────────
 Outputs:
-  WardrobeApiUrl:
-    Description: "URL base de la API de armario"
-    Value: !Sub "https://${WardrobeApi}.execute-api.${AWS::Region}.${AWS::URLSuffix}"
+  WardrobeEndpoint:
+    Description: "Endpoint de Nuestro armario en la API principal"
+    Value: !Sub "https://${CitasApi}.execute-api.${AWS::Region}.amazonaws.com/armario"
 
   WardrobeTableName:
     Description: "Tabla de prendas y sesiones de imagenes del armario"
